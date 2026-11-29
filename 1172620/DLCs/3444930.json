@@ -1,0 +1,129 @@
+{
+  "_change_number": 36124568,
+  "_missing_token": false,
+  "_sha": "c0799a7ae5348f209d8cce446032f3f10d23eb56",
+  "_size": 2497,
+  "appid": "3444930",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Rare Ltd",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Xbox Game Studios",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_18": "1",
+      "category_22": "1",
+      "category_27": "1",
+      "category_29": "1",
+      "category_35": "1",
+      "category_36": "1",
+      "category_38": "1",
+      "category_41": "1",
+      "category_42": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_49": "1",
+      "category_9": "1"
+    },
+    "controller_support": "partial",
+    "exfgls": "7",
+    "gameid": "3444930",
+    "genres": {
+      "0": "1",
+      "1": "25"
+    },
+    "header_image": {
+      "english": "header.jpg"
+    },
+    "name": "Sea of Thieves: 2025 Deluxe Bundle",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "1172620",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "1646722ab542934ff24ee782c5ac5b1f4120ae60/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1742497500",
+    "store_asset_mtime": "1742224910",
+    "store_screenshot": "14f3aa38be9147d1f7d85c86d8ebf3622d8d497e/ss_14f3aa38be9147d1f7d85c86d8ebf3622d8d497e.jpg",
+    "supported_languages": {
+      "brazilian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "thai": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "turkish": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Rare Ltd",
+    "dlcforappid": "1172620",
+    "homepage": "https://www.seaofthieves.com",
+    "mustownapptopurchase": "1172620",
+    "publisher": "Xbox Game Studios"
+  }
+}
