@@ -1,0 +1,52 @@
+{
+  "_change_number": 30816785,
+  "_missing_token": false,
+  "_sha": "a75d17a0ae2c76b7bc30413b10a75b5b8f0f852d",
+  "_size": 1093,
+  "appid": "3483830",
+  "common": {
+    "exfgls": "9",
+    "gameid": "3483830",
+    "name": "SUPER ROBOT WARS Y - Pre-Order Bonus Pack",
+    "name_localized": {
+      "brazilian": "SUPER ROBOT WARS Y - Pacote Bônus da Pré-Venda",
+      "japanese": "スーパーロボット大戦Y - 予約特典",
+      "koreana": "슈퍼로봇대전 Y - 예약 특전",
+      "latam": "SUPER ROBOT WARS Y - Paquete de bonificación por pedido anticipado",
+      "schinese": "超级机器人大战Y - 预购特典",
+      "tchinese": "超級機器人大戰Y - 預購特典"
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "1909950",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "122",
+      "1": "599",
+      "10": "4085",
+      "11": "5851",
+      "12": "4791",
+      "13": "3942",
+      "14": "4821",
+      "15": "5752",
+      "16": "3854",
+      "17": "1742",
+      "18": "4182",
+      "2": "9",
+      "3": "4434",
+      "4": "1741",
+      "5": "3799",
+      "6": "21725",
+      "7": "4325",
+      "8": "14139",
+      "9": "3871"
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "1909950",
+    "mustownapptopurchase": "1909950"
+  }
+}

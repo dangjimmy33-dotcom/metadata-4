@@ -1,0 +1,52 @@
+{
+  "_change_number": 30816797,
+  "_missing_token": false,
+  "_sha": "61f4630bf4de6dc79dea3f8c5d84d818e7c6f893",
+  "_size": 1199,
+  "appid": "3483910",
+  "common": {
+    "exfgls": "9",
+    "gameid": "3483910",
+    "name": "SUPER ROBOT WARS Y - Ultimate Edition Bonus",
+    "name_localized": {
+      "brazilian": "SUPER ROBOT WARS Y - Bônus da Edição Ultimate",
+      "japanese": "スーパーロボット大戦Y - デジタルアルティメットエディション購入特典",
+      "koreana": "슈퍼로봇대전 Y - 디지털 얼티밋 에디션 구매 특전",
+      "latam": "SUPER ROBOT WARS Y - Bonificación de la edición definitiva",
+      "schinese": "超级机器人大战Y - 数字终极版购入特典",
+      "tchinese": "超級機器人大戰Y - 數位終極版購入特典"
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "1909950",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "122",
+      "1": "599",
+      "10": "4085",
+      "11": "5851",
+      "12": "4791",
+      "13": "3942",
+      "14": "4821",
+      "15": "5752",
+      "16": "3854",
+      "17": "1742",
+      "18": "4182",
+      "2": "9",
+      "3": "4434",
+      "4": "1741",
+      "5": "3799",
+      "6": "21725",
+      "7": "4325",
+      "8": "14139",
+      "9": "3871"
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "1909950",
+    "mustownapptopurchase": "1909950"
+  }
+}

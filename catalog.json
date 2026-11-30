@@ -1419,6 +1419,81 @@
     "added_ts": 1794373036
   },
   {
+    "id": "game-1909950",
+    "appid": 1909950,
+    "name": "SUPER ROBOT WARS Y",
+    "developer": "Bandai Namco Forge Digitals Inc.",
+    "publisher": "Bandai Namco Entertainment Inc.",
+    "installdir": "SRWY",
+    "launch_exes": [
+      "SUPER ROBOT WARS Y.exe"
+    ],
+    "launch_exe": "SUPER ROBOT WARS Y.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "25923635",
+    "has_metadata": true,
+    "depot_base": 1909951,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1909950/6449ea94adba3f2a8e741f179397438d3c23623d/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1909950/c371e00ebf33b14be164d4e9d6485ac5ba2a4232/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "25923635",
+        "branch": "public",
+        "label": "Public - Build 25923635 (10/09/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "1909951",
+          "3390820",
+          "3483830",
+          "3483840",
+          "3483850",
+          "3483860",
+          "3483870",
+          "3483880",
+          "3483900",
+          "3483910",
+          "4126740"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796029913
+  },
+  {
     "id": "game-1962700",
     "appid": 1962700,
     "name": "Subnautica 2",
