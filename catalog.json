@@ -1000,6 +1000,72 @@
     "added_ts": 1794928025
   },
   {
+    "id": "game-1451190",
+    "appid": 1451190,
+    "name": "Undisputed",
+    "developer": "Steel City Interactive",
+    "publisher": "Deep Silver",
+    "installdir": "Undisputed",
+    "launch_exes": [
+      "Undisputed.exe"
+    ],
+    "launch_exe": "Undisputed.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "21146495",
+    "has_metadata": true,
+    "depot_base": 1451191,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1451190/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1451190/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "21146495",
+        "branch": "public",
+        "label": "Public - Build 21146495 (12/11/2025)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228988",
+          "1451191"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796022143
+  },
+  {
     "id": "game-1462040",
     "appid": 1462040,
     "name": "FINAL FANTASY VII REMAKE INTERGRADE",
