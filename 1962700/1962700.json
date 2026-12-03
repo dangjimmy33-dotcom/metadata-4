@@ -2,6 +2,34 @@
   "_lastChecked": 1794329497,
   "_history": [
     {
+      "buildId": "26494769",
+      "branch": "public 🔥Subnautica 2 Early Access 2.0 - Tar Trek Update",
+      "timeUpdated": 1793946549,
+      "firstSeen": 1796264470,
+      "manifests": {
+        "228988": {
+          "gid": "6645201662696499616",
+          "size": 29212173,
+          "download": 22411856
+        },
+        "228989": {
+          "gid": "5753583882400741046",
+          "size": 25674515,
+          "download": 25108528
+        },
+        "228990": {
+          "gid": "1829726630299308803",
+          "size": 102931551,
+          "download": 100658080
+        },
+        "1962701": {
+          "gid": "3818651830503652192",
+          "size": 18130990466,
+          "download": 15800177520
+        }
+      }
+    },
+    {
       "buildId": "25400633",
       "branch": "public Subnautica 2 Early Access Buddy System Hotfix 2",
       "timeUpdated": 1789766490,

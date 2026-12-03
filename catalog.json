@@ -1505,7 +1505,7 @@
     ],
     "launch_exe": "Subnautica2.exe",
     "launch_exe_after_fix": "",
-    "build_id": "25400633",
+    "build_id": "26494769",
     "has_metadata": true,
     "depot_base": 1962701,
     "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1962700/bd66bf4a6db518e15573284aa4030d1f9e1f364d/library_600x900.jpg",
@@ -1516,11 +1516,34 @@
     ],
     "versions": [
       {
+        "id": "26494769",
+        "branch": "public 🔥Subnautica 2 Early Access 2.0 - Tar Trek Update",
+        "label": "public 🔥Subnautica 2 Early Access 2.0 - Tar Trek Update - Build 26494769 (11/06/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228988",
+          "228989",
+          "228990",
+          "1962701"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
         "id": "25400633",
         "branch": "public Subnautica 2 Early Access Buddy System Hotfix 2",
         "label": "public Subnautica 2 Early Access Buddy System Hotfix 2 - Build 25400633 (09/19/2026)",
         "is_ready": true,
-        "is_recommended": true,
+        "is_recommended": false,
         "manifest_depots": [
           "228988",
           "228989",
