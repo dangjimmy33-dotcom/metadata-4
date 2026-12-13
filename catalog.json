@@ -5406,6 +5406,72 @@
     "added_ts": 1795022737
   },
   {
+    "id": "game-666150",
+    "appid": 666150,
+    "name": "Prehistoric Kingdom",
+    "developer": "Blue Meridian",
+    "publisher": "Crytivo",
+    "installdir": "Prehistoric Kingdom",
+    "launch_exes": [
+      "Prehistoric Kingdom.exe"
+    ],
+    "launch_exe": "Prehistoric Kingdom.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "25078757",
+    "has_metadata": true,
+    "depot_base": 666151,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/666150/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/666150/92167f49be4287953da9c30f7a153f1b37a89d1b/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "25078757",
+        "branch": "public",
+        "label": "Public - Build 25078757 (09/02/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "666151",
+          "2562770"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1797175267
+  },
+  {
     "id": "game-911400",
     "appid": 911400,
     "name": "Assassin's Creed III Remastered",
