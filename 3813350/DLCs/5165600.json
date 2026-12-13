@@ -1,0 +1,156 @@
+{
+  "_change_number": 41003833,
+  "_missing_token": false,
+  "_sha": "52a3191128a589ed665ecbd35a70584c3888edfc",
+  "_size": 4087,
+  "appid": "5165600",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "INTI CREATES CO., LTD.",
+        "type": "developer"
+      },
+      "1": {
+        "name": "INTI CREATES CO., LTD.",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_28": "1",
+      "category_55": "1",
+      "category_57": "1",
+      "category_60": "1",
+      "category_62": "1"
+    },
+    "clienticon": "84a4f2060d6504b0665d887ef58bf0f0d412749e",
+    "controller_support": "full",
+    "controllertagwizard": "1",
+    "gameid": "5165600",
+    "genres": {
+      "0": "1",
+      "1": "25"
+    },
+    "header_image": {
+      "english": "dca5b259c6d029e20ae2e8a2253e5a2e87967429/header.jpg",
+      "japanese": "44eca45f3dc8e1e251560e0ce1f8a6ad5fe929be/header_japanese.jpg",
+      "koreana": "40f8e15cf777221e7c70619b7d76132bfe46b737/header_koreana.jpg",
+      "schinese": "07b3e828d8af8aa342814b18bbce3b3e609e3d8a/header_schinese.jpg",
+      "tchinese": "1d59a855664767380f0ea513f45a53bbcf28241d/header_tchinese.jpg"
+    },
+    "icon": "84a4f2060d6504b0665d887ef58bf0f0d412749e",
+    "name": "Azure Striker Gunvolt Trilogy Enhanced - Additional mode \"Azure Striker Gunvolt GX\"",
+    "name_localized": {
+      "japanese": "蒼き雷霆（アームドブルー） ガンヴォルト トライアングル エディション - 追加モード「蒼き雷霆（アームドブルー） ガンヴォルト GX」",
+      "koreana": "Azure Striker Gunvolt Trilogy Enhanced - 추가 모드 「Azure Striker Gunvolt GX」",
+      "schinese": "Azure Striker Gunvolt Trilogy Enhanced - 追加模式《苍蓝雷霆GUNVOLT GX》",
+      "tchinese": "Azure Striker Gunvolt Trilogy Enhanced - 追加模式《蒼藍雷霆GUNVOLT GX》"
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3813350",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "88",
+    "review_score": "8",
+    "small_capsule": {
+      "english": "e0f60bb31350cab988e5f75c2096baf7522fe142/capsule_231x87.jpg",
+      "japanese": "523cce21e25df722c003d11dbcd08711b57bfa61/capsule_231x87_japanese.jpg",
+      "koreana": "71caddd23e6462b85d4dfeadc8fd64a6035abb77/capsule_231x87_koreana.jpg",
+      "schinese": "32c70b4d791feb1de965f20037d2adf40bcbcb70/capsule_231x87_schinese.jpg",
+      "tchinese": "c6c95a97564948d8834a99bf373c54b61126954e/capsule_231x87_tchinese.jpg"
+    },
+    "steam_release_date": "1792652408",
+    "store_asset_mtime": "1792580071",
+    "store_screenshot": "881a37302bd7a2fc2d5aeb4b0fde72cf7786f7d0/ss_881a37302bd7a2fc2d5aeb4b0fde72cf7786f7d0.jpg",
+    "store_tags": {
+      "0": "19",
+      "1": "21",
+      "10": "4182",
+      "11": "1625",
+      "2": "5379",
+      "3": "4106",
+      "4": "3798",
+      "5": "4085",
+      "6": "3871",
+      "7": "3964",
+      "8": "3942",
+      "9": "1684"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "depots": {
+    "5165600": {
+      "dlcappid": "5165600",
+      "manifests": {
+        "public": {
+          "download": "859164816",
+          "gid": "3685630101497816761",
+          "size": "876780752"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "25901841",
+        "timebuildupdated": "1791878332",
+        "timeupdated": "1791878391"
+      }
+    }
+  },
+  "extended": {
+    "developer": "INTI CREATES CO., LTD.",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "3813350",
+    "homepage": "https://gunvolt.com/TE/",
+    "mustownapptopurchase": "3813350",
+    "publisher": "INTI CREATES CO., LTD."
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796029918,
-  "total_games": 25,
-  "total_dlcs": 245,
+  "updated_at": 1797166117,
+  "total_games": 26,
+  "total_dlcs": 246,
   "games": {
     "1038250": [
       "1363540",
@@ -201,6 +201,9 @@
       "540810",
       "598110",
       "3868650"
+    ],
+    "3813350": [
+      "5165600"
     ],
     "391220": [
       "418680",
@@ -2287,6 +2290,15 @@
       "store_visible": false,
       "metadata_file": "513710/DLCs/5088110.json"
     },
+    "5165600": {
+      "appid": "5165600",
+      "name": "Azure Striker Gunvolt Trilogy Enhanced - Additional mode \"Azure Striker Gunvolt GX\"",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5165600/dca5b259c6d029e20ae2e8a2253e5a2e87967429/header.jpg",
+      "parent": "3813350",
+      "store_visible": false,
+      "metadata_file": "3813350/DLCs/5165600.json",
+      "metadata_status": "appinfo"
+    },
     "5307520": {
       "appid": "5307520",
       "name": "DREADMOOR Supporter Pack",
@@ -2325,6 +2337,14 @@
       "discovered": 11,
       "stored": 11,
       "full_appinfo": 11,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "3813350": {
+      "discovered": 1,
+      "stored": 1,
+      "full_appinfo": 1,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []

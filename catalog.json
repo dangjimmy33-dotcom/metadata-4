@@ -3298,6 +3298,74 @@
     "added_ts": 1794889815
   },
   {
+    "id": "game-3813350",
+    "appid": 3813350,
+    "name": "Azure Striker Gunvolt Trilogy Enhanced",
+    "developer": "INTI CREATES CO., LTD.",
+    "publisher": "INTI CREATES CO., LTD.",
+    "installdir": "Azure Striker Gunvolt Trilogy Enhanced",
+    "launch_exes": [
+      "game.exe"
+    ],
+    "launch_exe": "game.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26967276",
+    "has_metadata": true,
+    "depot_base": 3813351,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3813350/2fb4111ecf91360411504df6a28ea53f508f61ea/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3813350/fbf4317e737c7f2916c294a08c403967e344c7ff/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26967276",
+        "branch": "public Azure Striker Gunvolt Trilogy Enhanced has been updated to Ver.2.1.3.",
+        "label": "public Azure Striker Gunvolt Trilogy Enhanced has been updated to Ver.2.1.3. - Build 26967276 (11/27/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "3813351",
+          "5165600"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1797166112
+  },
+  {
     "id": "game-391220",
     "appid": 391220,
     "name": "Rise of the Tomb Raider",
