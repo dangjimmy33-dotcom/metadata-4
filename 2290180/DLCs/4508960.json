@@ -1,0 +1,23 @@
+{
+  "_change_number": 35529636,
+  "_missing_token": false,
+  "_sha": "3d439732c5c750d373e54f2f7bfdbd247d0f4570",
+  "_size": 452,
+  "appid": "4508960",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4508960",
+    "name": "Riders Republic - Motor Pack - Ubisoft Activation",
+    "parent": "2290180",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "dlcforappid": "2290180",
+    "legacykeylinkedexternally": "1",
+    "legacykeyproofofpurchaseticket": "1",
+    "legacykeyregistrationmethod": "api",
+    "mustownapptopurchase": "2290180",
+    "proofofpurchaseticketrevision": "1"
+  }
+}

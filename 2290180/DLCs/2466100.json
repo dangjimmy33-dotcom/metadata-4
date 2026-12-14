@@ -1,0 +1,123 @@
+{
+  "_change_number": 41325060,
+  "_missing_token": false,
+  "_sha": "b9a0014663b6962a2aa2a073e2626312f7dd9993",
+  "_size": 2347,
+  "appid": "2466100",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {
+      "0": {
+        "name": "Ubisoft Annecy",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Ubisoft Belgrade",
+        "type": "developer"
+      },
+      "2": {
+        "name": "Ubisoft Kyiv",
+        "type": "developer"
+      },
+      "3": {
+        "name": "Ubisoft Pune",
+        "type": "developer"
+      },
+      "4": {
+        "name": "Ubisoft Odesa",
+        "type": "developer"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_18": "1",
+      "category_2": "1",
+      "category_27": "1",
+      "category_35": "1",
+      "category_36": "1",
+      "category_38": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_49": "1",
+      "category_9": "1"
+    },
+    "controller_support": "partial",
+    "exfgls": "9",
+    "gameid": "2466100",
+    "genres": {
+      "0": "29",
+      "1": "18"
+    },
+    "header_image": {
+      "english": "header.jpg"
+    },
+    "name": "Riders Republic - Year One Pass",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2290180",
+    "primary_genre": "29",
+    "releasestate": "released",
+    "review_percentage": "52",
+    "review_score": "5",
+    "small_capsule": {
+      "english": "capsule_231x87.jpg"
+    },
+    "steam_release_date": "1686848301",
+    "store_asset_mtime": "1686324857",
+    "store_screenshot": "ss_c19862f9f1c2af01b3b7490c106350b4ad43ae3c.jpg",
+    "store_tags": {
+      "0": "128",
+      "1": "701"
+    },
+    "supported_languages": {
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Ubisoft Annecy",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "2290180",
+    "homepage": "https://www.ubisoft.com/en-gb/game/riders-republic",
+    "mustownapptopurchase": "2290180"
+  }
+}

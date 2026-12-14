@@ -1,0 +1,27 @@
+{
+  "_change_number": 22534048,
+  "_missing_token": false,
+  "_sha": "f05bb5d07fc85de38d6b02b392232271baeaed27",
+  "_size": 504,
+  "appid": "2466110",
+  "common": {
+    "exfgls": "9",
+    "gameid": "2466110",
+    "name": "Riders Republic - Year One Pass Ubisoft Activation",
+    "parent": "2290180",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "128",
+      "1": "701"
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "dlcforappid": "2290180",
+    "legacykeylinkedexternally": "1",
+    "legacykeyproofofpurchaseticket": "1",
+    "legacykeyregistrationmethod": "api",
+    "mustownapptopurchase": "2290180",
+    "proofofpurchaseticketrevision": "1"
+  }
+}

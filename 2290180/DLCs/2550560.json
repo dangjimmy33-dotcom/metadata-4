@@ -1,0 +1,24 @@
+{
+  "_change_number": 27102721,
+  "_missing_token": false,
+  "_sha": "e6826449a844a7e573c2d508b5675ecefd2ec191",
+  "_size": 481,
+  "appid": "2550560",
+  "common": {
+    "exfgls": "9",
+    "gameid": "2550560",
+    "name": "Riders Republic Complete Edition Ubisoft Activation",
+    "parent": "2290180",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2290180",
+    "legacykeylinkedexternally": "1",
+    "legacykeyproofofpurchaseticket": "1",
+    "legacykeyregistrationmethod": "api",
+    "mustownapptopurchase": "2290180",
+    "proofofpurchaseticketrevision": "1"
+  }
+}

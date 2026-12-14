@@ -1,0 +1,23 @@
+{
+  "_change_number": 22534048,
+  "_missing_token": false,
+  "_sha": "d12233104b72f36e118ff09d7af07b8cafe296c2",
+  "_size": 453,
+  "appid": "2605020",
+  "common": {
+    "exfgls": "9",
+    "gameid": "2605020",
+    "name": "Riders Republic Skate Plus Pack Ubisoft Activation",
+    "parent": "2290180",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "dlcforappid": "2290180",
+    "legacykeylinkedexternally": "1",
+    "legacykeyproofofpurchaseticket": "1",
+    "legacykeyregistrationmethod": "api",
+    "mustownapptopurchase": "2290180",
+    "proofofpurchaseticketrevision": "1"
+  }
+}

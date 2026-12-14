@@ -1,0 +1,26 @@
+{
+  "_change_number": 35529636,
+  "_missing_token": false,
+  "_sha": "f2f539d4076640091134980526dabbf2a14ca604",
+  "_size": 517,
+  "appid": "4508860",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4508860",
+    "name": "Riders Republic Deluxe Edition 2026 - Ubisoft Activation",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2290180",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "dlcforappid": "2290180",
+    "legacykeylinkedexternally": "1",
+    "legacykeyproofofpurchaseticket": "1",
+    "legacykeyregistrationmethod": "api",
+    "mustownapptopurchase": "2290180",
+    "proofofpurchaseticketrevision": "1"
+  }
+}

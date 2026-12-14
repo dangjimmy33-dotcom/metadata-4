@@ -1,0 +1,27 @@
+{
+  "_change_number": 22534048,
+  "_missing_token": false,
+  "_sha": "25de977a592fad86c5ebe59ee128e94686c74b54",
+  "_size": 510,
+  "appid": "2550520",
+  "common": {
+    "exfgls": "9",
+    "gameid": "2550520",
+    "name": "Riders Republic Season 8 Welcome Pack Ubisoft Activation",
+    "parent": "2290180",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "128",
+      "1": "701"
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "dlcforappid": "2290180",
+    "legacykeylinkedexternally": "1",
+    "legacykeyproofofpurchaseticket": "1",
+    "legacykeyregistrationmethod": "api",
+    "mustownapptopurchase": "2290180",
+    "proofofpurchaseticketrevision": "1"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_change_number": 22534048,
+  "_missing_token": false,
+  "_sha": "3808f14ad6345cb95fcd8fc7310640ebb807438f",
+  "_size": 501,
+  "appid": "2550550",
+  "common": {
+    "associations": {},
+    "exfgls": "9",
+    "gameid": "2550550",
+    "name": "Riders Republic 360 Edition Ubisoft Activation",
+    "parent": "2290180",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2290180",
+    "legacykeylinkedexternally": "1",
+    "legacykeyproofofpurchaseticket": "1",
+    "legacykeyregistrationmethod": "api",
+    "mustownapptopurchase": "2290180",
+    "proofofpurchaseticketrevision": "1"
+  }
+}

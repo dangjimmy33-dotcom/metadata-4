@@ -1,0 +1,23 @@
+{
+  "_change_number": 22534048,
+  "_missing_token": false,
+  "_sha": "5992440197c30fa27f8bf9e1db7b8033c89faadb",
+  "_size": 459,
+  "appid": "2468281",
+  "common": {
+    "exfgls": "9",
+    "gameid": "2468281",
+    "name": "Riders Republic Season 7 Welcome Pack Ubisoft Activation",
+    "parent": "2290180",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "dlcforappid": "2290180",
+    "legacykeylinkedexternally": "1",
+    "legacykeyproofofpurchaseticket": "1",
+    "legacykeyregistrationmethod": "api",
+    "mustownapptopurchase": "2290180",
+    "proofofpurchaseticketrevision": "1"
+  }
+}

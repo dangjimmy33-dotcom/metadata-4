@@ -1,7 +1,7 @@
 {
-  "updated_at": 1797175271,
-  "total_games": 27,
-  "total_dlcs": 247,
+  "updated_at": 1797259590,
+  "total_games": 28,
+  "total_dlcs": 276,
   "games": {
     "1038250": [
       "1363540",
@@ -116,6 +116,37 @@
       "282516",
       "324020",
       "324030"
+    ],
+    "2290180": [
+      "2389390",
+      "2389391",
+      "2389392",
+      "2389393",
+      "2389394",
+      "2400940",
+      "2466100",
+      "2466110",
+      "2468280",
+      "2468281",
+      "2550510",
+      "2550520",
+      "2550540",
+      "2550550",
+      "2550560",
+      "2605010",
+      "2605020",
+      "2735800",
+      "2735810",
+      "4508860",
+      "4508870",
+      "4508890",
+      "4508900",
+      "4508910",
+      "4508920",
+      "4508930",
+      "4508940",
+      "4508950",
+      "4508960"
     ],
     "2495100": [
       "3359740",
@@ -1353,6 +1384,96 @@
       "store_visible": false,
       "metadata_file": "513710/DLCs/2371620.json"
     },
+    "2389390": {
+      "appid": "2389390",
+      "name": "Riders Republic - Deluxe Edition Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2389390.json",
+      "metadata_status": "appinfo"
+    },
+    "2389391": {
+      "appid": "2389391",
+      "name": "Riders Republic - Gold Edition Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2389391.json",
+      "metadata_status": "appinfo"
+    },
+    "2389392": {
+      "appid": "2389392",
+      "name": "Riders Republic - Ultimate Edition Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2389392.json",
+      "metadata_status": "appinfo"
+    },
+    "2389393": {
+      "appid": "2389393",
+      "name": "AppID 2389393",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2389393.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "2389394": {
+      "appid": "2389394",
+      "name": "Riders Republic Season 6 Welcome Pack  Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2389394.json",
+      "metadata_status": "appinfo"
+    },
+    "2400940": {
+      "appid": "2400940",
+      "name": "Riders Republic Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2400940.json",
+      "metadata_status": "appinfo"
+    },
+    "2466100": {
+      "appid": "2466100",
+      "name": "Riders Republic - Year One Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2466100/header.jpg",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2466100.json",
+      "metadata_status": "appinfo"
+    },
+    "2466110": {
+      "appid": "2466110",
+      "name": "Riders Republic - Year One Pass Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2466110.json",
+      "metadata_status": "appinfo"
+    },
+    "2468280": {
+      "appid": "2468280",
+      "name": "AppID 2468280",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2468280.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "2468281": {
+      "appid": "2468281",
+      "name": "Riders Republic Season 7 Welcome Pack Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2468281.json",
+      "metadata_status": "appinfo"
+    },
     "2517160": {
       "appid": "2517160",
       "name": "SCUM Charms 1",
@@ -1369,6 +1490,51 @@
       "store_visible": false,
       "metadata_file": "513710/DLCs/2517170.json"
     },
+    "2550510": {
+      "appid": "2550510",
+      "name": "Riders Republic Season 8 Welcome Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2550510/header.jpg",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2550510.json",
+      "metadata_status": "appinfo"
+    },
+    "2550520": {
+      "appid": "2550520",
+      "name": "Riders Republic Season 8 Welcome Pack Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2550520.json",
+      "metadata_status": "appinfo"
+    },
+    "2550540": {
+      "appid": "2550540",
+      "name": "Riders Republic Skate Edition Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2550540.json",
+      "metadata_status": "appinfo"
+    },
+    "2550550": {
+      "appid": "2550550",
+      "name": "Riders Republic 360 Edition Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2550550.json",
+      "metadata_status": "appinfo"
+    },
+    "2550560": {
+      "appid": "2550560",
+      "name": "Riders Republic Complete Edition Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2550560.json",
+      "metadata_status": "appinfo"
+    },
     "2562770": {
       "appid": "2562770",
       "name": "Prehistoric Kingdom: Digital Artbook, Vol. 1",
@@ -1376,6 +1542,24 @@
       "parent": "666150",
       "store_visible": false,
       "metadata_file": "666150/DLCs/2562770.json",
+      "metadata_status": "appinfo"
+    },
+    "2605010": {
+      "appid": "2605010",
+      "name": "Riders Republic Skate Plus Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2605010/header.jpg",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2605010.json",
+      "metadata_status": "appinfo"
+    },
+    "2605020": {
+      "appid": "2605020",
+      "name": "Riders Republic Skate Plus Pack Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2605020.json",
       "metadata_status": "appinfo"
     },
     "2651720": {
@@ -1409,6 +1593,24 @@
       "parent": "934700",
       "store_visible": false,
       "metadata_file": "934700/DLCs/2667910.json"
+    },
+    "2735800": {
+      "appid": "2735800",
+      "name": "AppID 2735800",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2735800.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "2735810": {
+      "appid": "2735810",
+      "name": "Riders Republic Season 9 Welcome Pack Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/2735810.json",
+      "metadata_status": "appinfo"
     },
     "2813000": {
       "appid": "2813000",
@@ -2206,6 +2408,96 @@
       "metadata_file": "4407750/DLCs/4407660.json",
       "metadata_status": "appinfo"
     },
+    "4508860": {
+      "appid": "4508860",
+      "name": "Riders Republic Deluxe Edition 2026 - Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/4508860.json",
+      "metadata_status": "appinfo"
+    },
+    "4508870": {
+      "appid": "4508870",
+      "name": "Riders Republic Premium Edition 2026 - Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/4508870.json",
+      "metadata_status": "appinfo"
+    },
+    "4508890": {
+      "appid": "4508890",
+      "name": "Riders Republic Careers Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4508890/bd0bf9c42abf0050dd3b8d470704609420c0c163/header.jpg",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/4508890.json",
+      "metadata_status": "appinfo"
+    },
+    "4508900": {
+      "appid": "4508900",
+      "name": "Riders Republic Frenzy Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4508900/c8147656e6afcabdc0c4cb49eb30482a993fa9e4/header.jpg",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/4508900.json",
+      "metadata_status": "appinfo"
+    },
+    "4508910": {
+      "appid": "4508910",
+      "name": "Riders Republic X-TREME Board Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4508910/ca5b48dd8b7bd5520aaa5f9a5627a1de8a2ab2e1/header.jpg",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/4508910.json",
+      "metadata_status": "appinfo"
+    },
+    "4508920": {
+      "appid": "4508920",
+      "name": "Riders Republic Motor Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4508920/2ccd7e9bec23dae9f3c94a144db8091cb1889a83/header.jpg",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/4508920.json",
+      "metadata_status": "appinfo"
+    },
+    "4508930": {
+      "appid": "4508930",
+      "name": "Riders Republic - Careers Pack - Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/4508930.json",
+      "metadata_status": "appinfo"
+    },
+    "4508940": {
+      "appid": "4508940",
+      "name": "Riders Republic - Frenzy Pack - Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/4508940.json",
+      "metadata_status": "appinfo"
+    },
+    "4508950": {
+      "appid": "4508950",
+      "name": "Riders Republic - Xtreme Pack - Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/4508950.json",
+      "metadata_status": "appinfo"
+    },
+    "4508960": {
+      "appid": "4508960",
+      "name": "Riders Republic - Motor Pack - Ubisoft Activation",
+      "image": "",
+      "parent": "2290180",
+      "store_visible": false,
+      "metadata_file": "2290180/DLCs/4508960.json",
+      "metadata_status": "appinfo"
+    },
     "4529160": {
       "appid": "4529160",
       "name": "SCUM Woodland Hunter Pack",
@@ -2367,6 +2659,14 @@
       "full_appinfo": 1,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "2290180": {
+      "discovered": 29,
+      "stored": 29,
+      "full_appinfo": 26,
+      "steam_store": 0,
+      "parent_appinfo": 3,
       "missing_files": []
     }
   }
