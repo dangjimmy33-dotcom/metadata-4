@@ -1,0 +1,22 @@
+{
+  "_change_number": 39787907,
+  "_missing_token": false,
+  "_sha": "fba9eaf01c3804a89f391ba0ac60d94ee6c9f834",
+  "_size": 339,
+  "appid": "4351720",
+  "common": {
+    "gameid": "4351720",
+    "name": "REANIMAL - Full Game",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2129530",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2129530",
+    "mustownapptopurchase": "2129530"
+  }
+}

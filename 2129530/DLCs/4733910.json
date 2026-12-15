@@ -1,0 +1,187 @@
+{
+  "_change_number": 42249703,
+  "_missing_token": false,
+  "_sha": "b67b19b7373e2b55cf2e84be080a0a24a7ff2a1a",
+  "_size": 3636,
+  "appid": "4733910",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Tarsier Studios",
+        "type": "developer"
+      },
+      "1": {
+        "name": "THQ Nordic",
+        "type": "publisher"
+      },
+      "2": {
+        "name": "REANIMAL",
+        "type": "franchise"
+      },
+      "3": {
+        "name": "THQ Nordic",
+        "type": "franchise"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_24": "1",
+      "category_27": "1",
+      "category_28": "1",
+      "category_29": "1",
+      "category_38": "1",
+      "category_39": "1",
+      "category_44": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_55": "1",
+      "category_57": "1",
+      "category_60": "1",
+      "category_62": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_70": "1",
+      "category_74": "1",
+      "category_9": "1"
+    },
+    "clienticon": "9264a843165bb7936044b45307406522b4c27862",
+    "content_descriptors": {
+      "0": "1",
+      "1": "2",
+      "2": "5"
+    },
+    "content_descriptors_including_dlc": {
+      "0": "1",
+      "1": "2",
+      "2": "5"
+    },
+    "controller_support": "full",
+    "gameid": "4733910",
+    "genres": {
+      "0": "25"
+    },
+    "header_image": {
+      "english": "7c4b00ea0d4f08f793475fb5003a662750bfb6ff/header.jpg"
+    },
+    "icon": "9264a843165bb7936044b45307406522b4c27862",
+    "name": "REANIMAL: Red Flags",
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2129530",
+    "primary_genre": "25",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "bf063dca24509869550d543327a11da1f1aeb618/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1797342880",
+    "store_asset_mtime": "1797344832",
+    "store_screenshot": "784c2b722c4ec160be9734245261f10bda90e521/ss_784c2b722c4ec160be9734245261f10bda90e521.jpg",
+    "store_tags": {
+      "0": "1667",
+      "1": "1685",
+      "10": "3843",
+      "11": "4145",
+      "12": "7368",
+      "13": "3834",
+      "14": "1710",
+      "15": "7481",
+      "16": "1687",
+      "17": "4252",
+      "18": "5716",
+      "19": "4182",
+      "2": "21",
+      "3": "3859",
+      "4": "4166",
+      "5": "3841",
+      "6": "4342",
+      "7": "1664",
+      "8": "4191",
+      "9": "1697"
+    },
+    "supported_languages": {
+      "arabic": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "brazilian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "czech": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Tarsier Studios",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "2129530",
+    "homepage": "https://reanimal.thqnordic.com",
+    "mustownapptopurchase": "2129530",
+    "publisher": "THQ Nordic"
+  }
+}

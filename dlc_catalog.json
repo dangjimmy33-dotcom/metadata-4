@@ -1,7 +1,7 @@
 {
-  "updated_at": 1797259590,
-  "total_games": 28,
-  "total_dlcs": 276,
+  "updated_at": 1797350140,
+  "total_games": 29,
+  "total_dlcs": 281,
   "games": {
     "1038250": [
       "1363540",
@@ -105,6 +105,13 @@
       "227146",
       "227147",
       "227148"
+    ],
+    "2129530": [
+      "3954470",
+      "4112550",
+      "4351720",
+      "4733900",
+      "4733910"
     ],
     "214490": [
       "282510",
@@ -2282,6 +2289,15 @@
       "metadata_file": "1172620/DLCs/3937210.json",
       "metadata_status": "appinfo"
     },
+    "3954470": {
+      "appid": "3954470",
+      "name": "REANIMAL - Foxhead and Muttonhead Masks",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3954470/876ebb57dc0687812efa98bd94d057281fbc47ce/header.jpg",
+      "parent": "2129530",
+      "store_visible": false,
+      "metadata_file": "2129530/DLCs/3954470.json",
+      "metadata_status": "appinfo"
+    },
     "4030960": {
       "appid": "4030960",
       "name": "Undisputed - The Senator Pack",
@@ -2323,6 +2339,15 @@
       "parent": "513710",
       "store_visible": false,
       "metadata_file": "513710/DLCs/4062860.json"
+    },
+    "4112550": {
+      "appid": "4112550",
+      "name": "REANIMAL – Season Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4112550/d8e045cabbadb357b3b2e435ede48bf8d5f92c54/header.jpg",
+      "parent": "2129530",
+      "store_visible": false,
+      "metadata_file": "2129530/DLCs/4112550.json",
+      "metadata_status": "appinfo"
     },
     "4113840": {
       "appid": "4113840",
@@ -2372,6 +2397,15 @@
       "parent": "513710",
       "store_visible": false,
       "metadata_file": "513710/DLCs/4139450.json"
+    },
+    "4351720": {
+      "appid": "4351720",
+      "name": "REANIMAL - Full Game",
+      "image": "",
+      "parent": "2129530",
+      "store_visible": false,
+      "metadata_file": "2129530/DLCs/4351720.json",
+      "metadata_status": "appinfo"
     },
     "4369750": {
       "appid": "4369750",
@@ -2570,6 +2604,24 @@
       "store_visible": false,
       "metadata_file": "2495100/DLCs/4724090.json"
     },
+    "4733900": {
+      "appid": "4733900",
+      "name": "REANIMAL - The Prisoner",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4733900/e71153c1293cef824cf7be3d37e21b2e8fa06575/header.jpg",
+      "parent": "2129530",
+      "store_visible": false,
+      "metadata_file": "2129530/DLCs/4733900.json",
+      "metadata_status": "appinfo"
+    },
+    "4733910": {
+      "appid": "4733910",
+      "name": "REANIMAL: Red Flags",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4733910/7c4b00ea0d4f08f793475fb5003a662750bfb6ff/header.jpg",
+      "parent": "2129530",
+      "store_visible": false,
+      "metadata_file": "2129530/DLCs/4733910.json",
+      "metadata_status": "appinfo"
+    },
     "4765430": {
       "appid": "4765430",
       "name": "NBA 2K26 LTO Pre-Order Bonus",
@@ -2667,6 +2719,14 @@
       "full_appinfo": 26,
       "steam_store": 0,
       "parent_appinfo": 3,
+      "missing_files": []
+    },
+    "2129530": {
+      "discovered": 5,
+      "stored": 5,
+      "full_appinfo": 5,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }
