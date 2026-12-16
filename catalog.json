@@ -2822,6 +2822,75 @@
     "added_ts": 1794563243
   },
   {
+    "id": "game-3188660",
+    "appid": 3188660,
+    "name": "Motocross The Game",
+    "developer": "Virtual MX Studios",
+    "publisher": "Virtual MX Studios",
+    "installdir": "Motocross The Game",
+    "launch_exes": [
+      "start_protected_game.exe",
+      "MotocrossTheGameSteam.exe"
+    ],
+    "launch_exe": "start_protected_game.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26816788",
+    "has_metadata": true,
+    "depot_base": 3188665,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3188660/4ad8d68017a60150b67c1e805db4421625efa0c7/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3188660/9513e1b8bc37f12b8b30eb131c36c861b2628fb4/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)",
+      "Windows (32-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26816788",
+        "branch": "public Early Access Week 1 Patch",
+        "label": "public Early Access Week 1 Patch - Build 26816788 (11/20/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "3188665"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1797401022
+  },
+  {
     "id": "game-3263320",
     "appid": 3263320,
     "name": "Carry The Glass",
