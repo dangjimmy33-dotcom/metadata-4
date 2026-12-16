@@ -364,6 +364,73 @@
     "added_ts": 1794471256
   },
   {
+    "id": "game-1107320",
+    "appid": 1107320,
+    "name": "OUTBRK",
+    "developer": "Sublime",
+    "publisher": "Sublime",
+    "installdir": "OUTBRK",
+    "launch_exes": [
+      "Outbrk.exe"
+    ],
+    "launch_exe": "Outbrk.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26858774",
+    "has_metadata": true,
+    "depot_base": 1107321,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1107320/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1107320/adfd8af55badb108f18122d04871546128699ea7/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)",
+      "Windows (32-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26858774",
+        "branch": "public HOTFIX 0.4.2.1766 - GPU Memory Leak Fix",
+        "label": "public HOTFIX 0.4.2.1766 - GPU Memory Leak Fix - Build 26858774 (11/23/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "1107321"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1797395881
+  },
+  {
     "id": "game-1172380",
     "appid": 1172380,
     "name": "STAR WARS Jedi: Fallen Order™ ",
