@@ -1,0 +1,22 @@
+{
+  "appid": "957733",
+  "parent": "863550",
+  "name": "",
+  "parent_depots": {
+    "957733": {
+      "dlcappid": "957733",
+      "manifests": {
+        "public": {
+          "download": "1359914144",
+          "gid": "7946717522418176992",
+          "size": "2304765654"
+        }
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "863550/863550.json"
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "updated_at": 1797479783,
-  "total_games": 30,
-  "total_dlcs": 289,
+  "updated_at": 1797480823,
+  "total_games": 31,
+  "total_dlcs": 325,
   "games": {
     "1038250": [
       "1363540",
@@ -332,6 +332,44 @@
     ],
     "666150": [
       "2562770"
+    ],
+    "863550": [
+      "950540",
+      "950550",
+      "950551",
+      "950552",
+      "950553",
+      "950554",
+      "950555",
+      "950556",
+      "950557",
+      "950558",
+      "950559",
+      "950560",
+      "950561",
+      "950562",
+      "953090",
+      "953091",
+      "953092",
+      "953093",
+      "953094",
+      "953095",
+      "953096",
+      "957690",
+      "957693",
+      "957694",
+      "957695",
+      "957696",
+      "957697",
+      "957698",
+      "957730",
+      "957731",
+      "957733",
+      "957735",
+      "960831",
+      "960832",
+      "1083220",
+      "1131050"
     ],
     "911400": [
       "985980"
@@ -1082,6 +1120,195 @@
       "store_visible": false,
       "metadata_file": "513710/DLCs/919680.json"
     },
+    "950540": {
+      "appid": "950540",
+      "name": "AppID 950540",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/950540.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "950550": {
+      "appid": "950550",
+      "name": "AppID 950550",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/950550.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "950551": {
+      "appid": "950551",
+      "name": "AppID 950551",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/950551.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "950552": {
+      "appid": "950552",
+      "name": "AppID 950552",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/950552.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "950553": {
+      "appid": "950553",
+      "name": "AppID 950553",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/950553.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "950554": {
+      "appid": "950554",
+      "name": "AppID 950554",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/950554.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "950555": {
+      "appid": "950555",
+      "name": "AppID 950555",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/950555.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "950556": {
+      "appid": "950556",
+      "name": "HITMAN™ 2 - Hawke's Bay",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/header.jpg?t=1674755760",
+      "parent": "863550",
+      "store_visible": true,
+      "metadata_file": "863550/DLCs/950556.json",
+      "metadata_status": "steam_store"
+    },
+    "950557": {
+      "appid": "950557",
+      "name": "HITMAN™ 2 - Miami",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/950557/header.jpg",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/950557.json",
+      "metadata_status": "appinfo"
+    },
+    "950558": {
+      "appid": "950558",
+      "name": "HITMAN™ 2 - Santa Fortuna",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/950558/header.jpg",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/950558.json",
+      "metadata_status": "appinfo"
+    },
+    "950559": {
+      "appid": "950559",
+      "name": "HITMAN™ 2 - Mumbai",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/950559/header.jpg",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/950559.json",
+      "metadata_status": "appinfo"
+    },
+    "950560": {
+      "appid": "950560",
+      "name": "HITMAN™ 2 - Whittleton Creek",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/950560/header.jpg",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/950560.json",
+      "metadata_status": "appinfo"
+    },
+    "950561": {
+      "appid": "950561",
+      "name": "HITMAN™ 2 - Isle of Sgàil",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/950561/header.jpg",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/950561.json",
+      "metadata_status": "appinfo"
+    },
+    "950562": {
+      "appid": "950562",
+      "name": "HITMAN™ 2 - Himmelstein",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/950562/header.jpg",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/950562.json",
+      "metadata_status": "appinfo"
+    },
+    "953090": {
+      "appid": "953090",
+      "name": "AppID 953090",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/953090.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "953091": {
+      "appid": "953091",
+      "name": "AppID 953091",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/953091.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "953092": {
+      "appid": "953092",
+      "name": "AppID 953092",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/953092.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "953093": {
+      "appid": "953093",
+      "name": "AppID 953093",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/953093.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "953094": {
+      "appid": "953094",
+      "name": "AppID 953094",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/953094.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "953095": {
+      "appid": "953095",
+      "name": "AppID 953095",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/953095.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "953096": {
+      "appid": "953096",
+      "name": "AppID 953096",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/953096.json",
+      "metadata_status": "parent_appinfo"
+    },
     "953940": {
       "appid": "953940",
       "name": "Jurassic World Evolution: Secrets of Dr Wu",
@@ -1089,6 +1316,123 @@
       "parent": "648350",
       "store_visible": false,
       "metadata_file": "648350/DLCs/953940.json"
+    },
+    "957690": {
+      "appid": "957690",
+      "name": "HITMAN™ 2 - Expansion Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/957690/header.jpg",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/957690.json",
+      "metadata_status": "appinfo"
+    },
+    "957693": {
+      "appid": "957693",
+      "name": "AppID 957693",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/957693.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "957694": {
+      "appid": "957694",
+      "name": "AppID 957694",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/957694.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "957695": {
+      "appid": "957695",
+      "name": "HITMAN™ 2 - Special Assignments Pack 1",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/957695/header.jpg?t=1674755760",
+      "parent": "863550",
+      "store_visible": true,
+      "metadata_file": "863550/DLCs/957695.json",
+      "metadata_status": "steam_store"
+    },
+    "957696": {
+      "appid": "957696",
+      "name": "AppID 957696",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/957696.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "957697": {
+      "appid": "957697",
+      "name": "AppID 957697",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/957697.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "957698": {
+      "appid": "957698",
+      "name": "AppID 957698",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/957698.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "957730": {
+      "appid": "957730",
+      "name": "HITMAN™ 2 - New York",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/957730/header.jpg?t=1674755761",
+      "parent": "863550",
+      "store_visible": true,
+      "metadata_file": "863550/DLCs/957730.json",
+      "metadata_status": "steam_store"
+    },
+    "957731": {
+      "appid": "957731",
+      "name": "AppID 957731",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/957731.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "957733": {
+      "appid": "957733",
+      "name": "AppID 957733",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/957733.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "957735": {
+      "appid": "957735",
+      "name": "AppID 957735",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/957735.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "960831": {
+      "appid": "960831",
+      "name": "HITMAN™ 2 - GOTY Legacy Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960831/header.jpg",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/960831.json",
+      "metadata_status": "appinfo"
+    },
+    "960832": {
+      "appid": "960832",
+      "name": "HITMAN™ 2 - GOTY Upgrade Legacy Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960832/header.jpg",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/960832.json",
+      "metadata_status": "appinfo"
     },
     "965420": {
       "appid": "965420",
@@ -1130,6 +1474,15 @@
       "store_visible": false,
       "metadata_file": "648350/DLCs/1028430.json"
     },
+    "1083220": {
+      "appid": "1083220",
+      "name": "AppID 1083220",
+      "image": "",
+      "parent": "863550",
+      "store_visible": false,
+      "metadata_file": "863550/DLCs/1083220.json",
+      "metadata_status": "parent_appinfo"
+    },
     "1107760": {
       "appid": "1107760",
       "name": "Jurassic World Evolution: Herbivore Dinosaur Pack",
@@ -1137,6 +1490,15 @@
       "parent": "648350",
       "store_visible": false,
       "metadata_file": "648350/DLCs/1107760.json"
+    },
+    "1131050": {
+      "appid": "1131050",
+      "name": "HITMAN 2 - Silver to Gold Upgrade",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/header.jpg?t=1674755761",
+      "parent": "863550",
+      "store_visible": true,
+      "metadata_file": "863550/DLCs/1131050.json",
+      "metadata_status": "steam_store"
     },
     "1144410": {
       "appid": "1144410",
@@ -2817,6 +3179,14 @@
       "full_appinfo": 8,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "863550": {
+      "discovered": 36,
+      "stored": 36,
+      "full_appinfo": 9,
+      "steam_store": 4,
+      "parent_appinfo": 23,
       "missing_files": []
     }
   }

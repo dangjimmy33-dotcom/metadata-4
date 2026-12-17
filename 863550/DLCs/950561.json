@@ -1,0 +1,102 @@
+{
+  "_change_number": 35188207,
+  "_missing_token": false,
+  "_sha": "ec3b907d12da20a2dc662a97a3293e914a90a392",
+  "_size": 1888,
+  "appid": "950561",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {
+      "0": {
+        "name": "IO Interactive A/S",
+        "type": "developer"
+      },
+      "1": {
+        "name": "IO Interactive A/S",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_2": "1",
+      "category_62": "1"
+    },
+    "content_descriptors": {
+      "0": "2",
+      "1": "5"
+    },
+    "content_descriptors_including_dlc": {
+      "0": "2",
+      "1": "5"
+    },
+    "gameid": "950561",
+    "genres": {
+      "0": "1"
+    },
+    "header_image": {
+      "english": "header.jpg"
+    },
+    "metacritic_name": "HITMAN 2 DLC12",
+    "name": "HITMAN™ 2 - Isle of Sgàil",
+    "osarch": "",
+    "oslist": "windows",
+    "parent": "863550",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "85",
+    "review_score": "8",
+    "small_capsule": {
+      "english": "capsule_231x87.jpg"
+    },
+    "steam_release_date": "1541786400",
+    "store_asset_mtime": "1572863095",
+    "store_screenshot": "ss_e988f102bc27d27177a8d47a72cde5d6b145351a.jpg",
+    "store_tags": {
+      "0": "19",
+      "1": "4345",
+      "2": "4667"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "IO Interactive A/S",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "863550",
+    "mustownapptopurchase": "863550",
+    "publisher": "IO Interactive A/S"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "appid": "957696",
+  "parent": "863550",
+  "name": "",
+  "parent_depots": {
+    "957696": {
+      "dlcappid": "957696",
+      "manifests": {
+        "public": {
+          "download": "8221462496",
+          "gid": "7720486227841370037",
+          "size": "13647837772"
+        }
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "863550/863550.json"
+  }
+}

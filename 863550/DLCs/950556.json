@@ -1,0 +1,178 @@
+{
+  "appid": "950556",
+  "parent": "863550",
+  "name": "HITMAN™ 2 - Hawke's Bay",
+  "store": {
+    "type": "dlc",
+    "name": "HITMAN™ 2 - Hawke's Bay",
+    "steam_appid": 950556,
+    "required_age": 0,
+    "is_free": false,
+    "detailed_description": "Your mission brings you to the moonlit beaches and roaring waves off the coast of Hawke's Bay, New Zealand. Enjoy a moonlit stroll and retire for the evening on the deck of a highly secured luxury beach house designed by renowned architect Oscar Wong.",
+    "about_the_game": "Your mission brings you to the moonlit beaches and roaring waves off the coast of Hawke's Bay, New Zealand. Enjoy a moonlit stroll and retire for the evening on the deck of a highly secured luxury beach house designed by renowned architect Oscar Wong.",
+    "short_description": "Enjoy a moonlit stroll to the sounds of roaring waves off the coast of Hawke's Bay, New Zealand, and retire for the evening on the deck of a highly secured luxury beach house designed by renowned architect Oscar Wong.",
+    "fullgame": {
+      "appid": "863550",
+      "name": "HITMAN™ 2"
+    },
+    "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Polish, Portuguese - Brazil, Russian<br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/header.jpg?t=1674755760",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/capsule_231x87.jpg?t=1674755760",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/capsule_184x69.jpg?t=1674755760",
+    "website": "",
+    "pc_requirements": {
+      "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> OS 64-bit Windows 7<br></li><li><strong>Processor:</strong> Intel CPU Core i5-2500K 3.3GHz / AMD CPU Phenom II X4 940<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 660 / Radeon HD 7870<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 60 GB available space</li></ul>",
+      "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> OS 64-bit Windows 7 / 64-bit Windows 8 (8.1) or Windows 10<br></li><li><strong>Processor:</strong> Intel CPU Core i7 4790 4 GHz<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GPU GeForce GTX 1070 / AMD GPU Radeon RX Vega 56 8GB<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 60 GB available space</li></ul>"
+    },
+    "mac_requirements": [],
+    "linux_requirements": [],
+    "legal_notice": "HITMAN™ © 2018 IO Interactive A/S. IO Interactive, IOI logo, HITMAN, HITMAN logo, and WORLD OF ASSASSINATION are trademarks or registered trademarks owned by or exclusively licensed to IO Interactive A/S. WBIE logo, WB SHIELD: ™ logo and Warner Bros. are trademarks or registered trademarks owned by Warner Bros. Home Entertainment Inc. All other trademarks are the property of their respective owners. Made in Denmark. All rights reserved.",
+    "developers": [
+      "IO Interactive A/S"
+    ],
+    "publishers": [
+      "IO Interactive A/S"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      {
+        "id": 2,
+        "description": "Single-player"
+      },
+      {
+        "id": 21,
+        "description": "Downloadable Content"
+      },
+      {
+        "id": 62,
+        "description": "Family Sharing"
+      }
+    ],
+    "genres": [
+      {
+        "id": "1",
+        "description": "Action"
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 0,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/ss_4dd2f4f5f808f6dfe3657077a20cafd42df0d65e.600x338.jpg?t=1674755760",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/ss_4dd2f4f5f808f6dfe3657077a20cafd42df0d65e.1920x1080.jpg?t=1674755760"
+      },
+      {
+        "id": 1,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/ss_66fcc942b6579c07e603b82ce3607345112dcc0e.600x338.jpg?t=1674755760",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/ss_66fcc942b6579c07e603b82ce3607345112dcc0e.1920x1080.jpg?t=1674755760"
+      },
+      {
+        "id": 2,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/ss_e626f58d79d2c18420891cef2f50ddb7931b57e8.600x338.jpg?t=1674755760",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/ss_e626f58d79d2c18420891cef2f50ddb7931b57e8.1920x1080.jpg?t=1674755760"
+      },
+      {
+        "id": 3,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/ss_6ba9e93a77f76a6912474f28b9909b1c8b8affe0.600x338.jpg?t=1674755760",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/ss_6ba9e93a77f76a6912474f28b9909b1c8b8affe0.1920x1080.jpg?t=1674755760"
+      },
+      {
+        "id": 4,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/ss_9de04200a26f8f8b58fb52b5b58b88cfe2a5be7f.600x338.jpg?t=1674755760",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/ss_9de04200a26f8f8b58fb52b5b58b88cfe2a5be7f.1920x1080.jpg?t=1674755760"
+      },
+      {
+        "id": 5,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/ss_c9014a4d7d935611e15b8078774990bb777c0340.600x338.jpg?t=1674755760",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/ss_c9014a4d7d935611e15b8078774990bb777c0340.1920x1080.jpg?t=1674755760"
+      }
+    ],
+    "release_date": {
+      "coming_soon": false,
+      "date": "Nov 9, 2018"
+    },
+    "support_info": {
+      "url": "http://support.wbgames.com",
+      "email": "support@wbgames.com or Wbgames.intsupport@warnerbros.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/950556?t=1674755760",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/950556/page_bg_raw.jpg?t=1674755760",
+    "content_descriptors": {
+      "ids": [
+        2,
+        5
+      ],
+      "notes": "This Game may contain content not appropriate for all ages, or may not be appropriate for viewing at work: Frequent Violence or Gore, General Mature Content."
+    },
+    "ratings": {
+      "esrb": {
+        "rating": "m",
+        "descriptors": "Blood\r\nIntense Violence\r\nStrong Language\r\nUse of Drugs and Alcohol",
+        "required_age": "17"
+      },
+      "pegi": {
+        "rating": "18",
+        "descriptors": "Violence\r\nBad Language",
+        "required_age": "18"
+      },
+      "usk": {
+        "rating": "18",
+        "use_age_gate": "true",
+        "required_age": "18"
+      },
+      "oflc": {
+        "rating": "ma15",
+        "descriptors": "Strong Violence\r\nOnline Interactivity",
+        "use_age_gate": "true",
+        "required_age": "15"
+      },
+      "nzoflc": {
+        "rating": "r18",
+        "descriptors": "Violence and content that may disturb",
+        "use_age_gate": "true",
+        "required_age": "18"
+      },
+      "cero": {
+        "rating": "z",
+        "descriptors": "Violence\r\nCrime",
+        "required_age": "18"
+      },
+      "kgrb": {
+        "rating": "18",
+        "descriptors": "Violence\r\nLanguage\r\nAlcohol\r\nTobacco\r\nDrug\r\nCrime",
+        "use_age_gate": "true",
+        "required_age": "18"
+      },
+      "dejus": {
+        "rating": "18",
+        "descriptors": "Drogas\r\nLinguagem Imprópria\r\nViolência Extrema",
+        "required_age": "18"
+      },
+      "fpb": {
+        "rating": "18",
+        "descriptors": "Substance abuse\r\nLanguage\r\nViolence\r\nCompetitive intensity",
+        "use_age_gate": "true",
+        "required_age": "18"
+      },
+      "csrr": {
+        "rating": "R",
+        "descriptors": "Violence\r\nTobacco &amp; Alcohol\r\nDrugs\r\nImproper Language\r\nAnt-social",
+        "required_age": "18"
+      },
+      "crl": {
+        "rating": "18",
+        "use_age_gate": "true",
+        "required_age": "18"
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "steam_store",
+    "full_appinfo": false,
+    "source": "https://store.steampowered.com/api/appdetails?appids=950556&cc=us&l=english"
+  }
+}

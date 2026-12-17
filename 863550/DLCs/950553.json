@@ -1,0 +1,22 @@
+{
+  "appid": "950553",
+  "parent": "863550",
+  "name": "",
+  "parent_depots": {
+    "950553": {
+      "dlcappid": "950553",
+      "manifests": {
+        "public": {
+          "download": "4601815392",
+          "gid": "7202317615959168424",
+          "size": "7098384969"
+        }
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "863550/863550.json"
+  }
+}

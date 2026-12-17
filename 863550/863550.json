@@ -1,0 +1,667 @@
+{
+  "_lastChecked": 1797480725,
+  "_history": [
+    {
+      "buildId": "5704113",
+      "branch": "public",
+      "timeUpdated": 1603109828,
+      "firstSeen": 1797480792,
+      "manifests": {
+        "228990": {
+          "gid": "1829726630299308803",
+          "size": 102931551,
+          "download": 100658080
+        },
+        "863552": {
+          "gid": "8459619149605152992",
+          "size": 15963162290,
+          "download": 10764460880
+        },
+        "950540": {
+          "gid": "713676838971948215",
+          "size": 5328754533,
+          "download": 3367677056
+        },
+        "950550": {
+          "gid": "7280874569789929933",
+          "size": 9844641410,
+          "download": 6094034112
+        },
+        "950551": {
+          "gid": "2604013454926315396",
+          "size": 6700947952,
+          "download": 4045473552
+        },
+        "950552": {
+          "gid": "3541137003327159376",
+          "size": 12066479478,
+          "download": 7300456832
+        },
+        "950553": {
+          "gid": "7202317615959168424",
+          "size": 7098384969,
+          "download": 4601815392
+        },
+        "950554": {
+          "gid": "7194555723441966272",
+          "size": 7037784330,
+          "download": 4508114528
+        },
+        "950555": {
+          "gid": "7118993928961481633",
+          "size": 6428147174,
+          "download": 3980736288
+        },
+        "950556": {
+          "gid": "2485049231804846775",
+          "size": 16,
+          "download": 64
+        },
+        "950557": {
+          "gid": "2128863533266976433",
+          "size": 9135769090,
+          "download": 5649634080
+        },
+        "950558": {
+          "gid": "4049409208456328140",
+          "size": 10129468058,
+          "download": 6413091152
+        },
+        "950559": {
+          "gid": "5241588772210135562",
+          "size": 8746634171,
+          "download": 5753431952
+        },
+        "950560": {
+          "gid": "7753401409334144897",
+          "size": 8529774811,
+          "download": 5338288192
+        },
+        "950561": {
+          "gid": "1756984569382820341",
+          "size": 7765516220,
+          "download": 5203764112
+        },
+        "950562": {
+          "gid": "6913276646399739317",
+          "size": 2438426649,
+          "download": 1557411776
+        },
+        "957695": {
+          "gid": "984705860707264944",
+          "size": 14533626250,
+          "download": 9474908768
+        },
+        "957696": {
+          "gid": "7720486227841370037",
+          "size": 13647837772,
+          "download": 8221462496
+        },
+        "957730": {
+          "gid": "8042561581938616126",
+          "size": 4778479618,
+          "download": 2972499696
+        },
+        "957731": {
+          "gid": "2034112723418130647",
+          "size": 5193633503,
+          "download": 3274312992
+        },
+        "957733": {
+          "gid": "7946717522418176992",
+          "size": 2304765654,
+          "download": 1359914144
+        },
+        "957735": {
+          "gid": "518604392585475730",
+          "size": 2980529275,
+          "download": 1708442272
+        }
+      }
+    }
+  ],
+  "_change_number": 37438766,
+  "_missing_token": false,
+  "_sha": "961c5d97df19c6f3cf9b3f308ed12c2cae929a42",
+  "_size": 11154,
+  "appid": "863550",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {
+      "0": {
+        "name": "IO Interactive A/S",
+        "type": "developer"
+      },
+      "1": {
+        "name": "IO Interactive A/S",
+        "type": "publisher"
+      },
+      "2": {
+        "name": "Hitman",
+        "type": "franchise"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_28": "1",
+      "category_29": "1",
+      "category_38": "1",
+      "category_41": "1",
+      "category_42": "1",
+      "category_43": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_62": "1",
+      "category_9": "1"
+    },
+    "clienticon": "635743783810874a3a293d01b478280eaef3da18",
+    "clienttga": "05d3faea1c70fb7f0571a14c695f1b551a96ea11",
+    "community_hub_visible": "1",
+    "community_visible_stats": "1",
+    "content_descriptors": {
+      "0": "2",
+      "1": "5"
+    },
+    "content_descriptors_including_dlc": {
+      "0": "1",
+      "1": "2",
+      "2": "5"
+    },
+    "controller_support": "full",
+    "eulas": {
+      "0": {
+        "id": "863550_eula_0",
+        "name": "HITMAN™ 2 EULA",
+        "url": "https://store.steampowered.com//eula/863550_eula_0"
+      }
+    },
+    "gameid": "863550",
+    "genres": {
+      "0": "1"
+    },
+    "header_image": {
+      "english": "header.jpg"
+    },
+    "icon": "3f7c071da7a338e03f6243b73c02c072f1bacee9",
+    "languages": {
+      "brazilian": "1",
+      "english": "1",
+      "french": "1",
+      "german": "1",
+      "italian": "1",
+      "japanese": "1",
+      "polish": "1",
+      "russian": "1",
+      "schinese": "1",
+      "spanish": "1"
+    },
+    "library_assets": {
+      "library_capsule": "en",
+      "library_hero": "en",
+      "library_logo": "en",
+      "logo_position": {
+        "height_pct": "18",
+        "pinned_position": "BottomCenter",
+        "width_pct": "50"
+      }
+    },
+    "library_assets_full": {
+      "library_capsule": {
+        "image": {
+          "english": "library_600x900.jpg"
+        },
+        "image2x": {
+          "english": "library_600x900_2x.jpg"
+        }
+      },
+      "library_hero": {
+        "image": {
+          "english": "library_hero.jpg"
+        },
+        "image2x": {
+          "english": "library_hero_2x.jpg"
+        }
+      },
+      "library_logo": {
+        "image": {
+          "english": "logo.png"
+        },
+        "image2x": {
+          "english": "logo_2x.png"
+        },
+        "logo_position": {
+          "height_pct": "18",
+          "pinned_position": "BottomCenter",
+          "width_pct": "50"
+        }
+      }
+    },
+    "logo": "08149005e23daa744c29bf04a3929bbc372c9649",
+    "logo_small": "08149005e23daa744c29bf04a3929bbc372c9649_thumb",
+    "metacritic_fullurl": "https://www.metacritic.com/game/pc/hitman-2?ftag=MCD-06-10aaa1f",
+    "metacritic_name": "Hitman 2",
+    "metacritic_score": "82",
+    "name": "HITMAN™ 2",
+    "original_release_date": "1542096000",
+    "osarch": "",
+    "oslist": "windows",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "90",
+    "review_score": "8",
+    "small_capsule": {
+      "english": "capsule_231x87.jpg"
+    },
+    "steam_deck_compatibility": {
+      "category": "3",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "0",
+        "primary_player_is_controller_slot_0": "1",
+        "recommended_runtime": "proton-stable",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "0",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "0",
+        "supported_input": "gamepad"
+      },
+      "steam_machine_compatibility": "3",
+      "steam_machine_tests": {
+        "0": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsMatchDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        },
+        "1": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
+        }
+      },
+      "test_timestamp": "1646352000",
+      "tested_build_id": "5704113",
+      "tests": {
+        "0": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigFullyFunctional"
+        },
+        "1": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsMatchDeckDevice"
+        },
+        "2": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        },
+        "4": {
+          "display": "1",
+          "token": "#SteamDeckVerified_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
+        }
+      }
+    },
+    "steam_release_date": "1542132000",
+    "store_asset_mtime": "1667310982",
+    "store_tags": {
+      "0": "1687",
+      "1": "97070",
+      "10": "4345",
+      "11": "1664",
+      "12": "1774",
+      "13": "4166",
+      "14": "3814",
+      "15": "1685",
+      "16": "4136",
+      "17": "3843",
+      "18": "1756",
+      "19": "6650",
+      "2": "19",
+      "3": "4182",
+      "4": "1697",
+      "5": "3859",
+      "6": "4667",
+      "7": "1695",
+      "8": "3810",
+      "9": "9"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "Game"
+  },
+  "config": {
+    "installdir": "HITMAN2",
+    "launch": {
+      "0": {
+        "config": {
+          "oslist": "windows"
+        },
+        "executable": "Launcher.exe",
+        "type": "default"
+      }
+    },
+    "steamcontrollertouchconfigdetails": {
+      "2109129596": {
+        "controller_type": "controller_mobile_touch",
+        "enabled_branches": "default",
+        "use_action_block": "false"
+      }
+    },
+    "steamcontrollertouchtemplateindex": "1"
+  },
+  "depots": {
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "100658080",
+          "gid": "1829726630299308803",
+          "size": "102931551"
+        }
+      }
+    },
+    "863552": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "public": {
+          "download": "10764460880",
+          "gid": "8459619149605152992",
+          "size": "15963162290"
+        }
+      }
+    },
+    "950540": {
+      "dlcappid": "950540",
+      "manifests": {
+        "public": {
+          "download": "3367677056",
+          "gid": "713676838971948215",
+          "size": "5328754533"
+        }
+      }
+    },
+    "950550": {
+      "dlcappid": "950550",
+      "manifests": {
+        "public": {
+          "download": "6094034112",
+          "gid": "7280874569789929933",
+          "size": "9844641410"
+        }
+      }
+    },
+    "950551": {
+      "dlcappid": "950551",
+      "manifests": {
+        "public": {
+          "download": "4045473552",
+          "gid": "2604013454926315396",
+          "size": "6700947952"
+        }
+      }
+    },
+    "950552": {
+      "dlcappid": "950552",
+      "manifests": {
+        "public": {
+          "download": "7300456832",
+          "gid": "3541137003327159376",
+          "size": "12066479478"
+        }
+      }
+    },
+    "950553": {
+      "dlcappid": "950553",
+      "manifests": {
+        "public": {
+          "download": "4601815392",
+          "gid": "7202317615959168424",
+          "size": "7098384969"
+        }
+      }
+    },
+    "950554": {
+      "dlcappid": "950554",
+      "manifests": {
+        "public": {
+          "download": "4508114528",
+          "gid": "7194555723441966272",
+          "size": "7037784330"
+        }
+      }
+    },
+    "950555": {
+      "dlcappid": "950555",
+      "manifests": {
+        "public": {
+          "download": "3980736288",
+          "gid": "7118993928961481633",
+          "size": "6428147174"
+        }
+      }
+    },
+    "950556": {
+      "dlcappid": "950556",
+      "manifests": {
+        "public": {
+          "download": "64",
+          "gid": "2485049231804846775",
+          "size": "16"
+        }
+      }
+    },
+    "950557": {
+      "dlcappid": "950557",
+      "manifests": {
+        "public": {
+          "download": "5649634080",
+          "gid": "2128863533266976433",
+          "size": "9135769090"
+        }
+      }
+    },
+    "950558": {
+      "dlcappid": "950558",
+      "manifests": {
+        "public": {
+          "download": "6413091152",
+          "gid": "4049409208456328140",
+          "size": "10129468058"
+        }
+      }
+    },
+    "950559": {
+      "dlcappid": "950559",
+      "manifests": {
+        "public": {
+          "download": "5753431952",
+          "gid": "5241588772210135562",
+          "size": "8746634171"
+        }
+      }
+    },
+    "950560": {
+      "dlcappid": "950560",
+      "manifests": {
+        "public": {
+          "download": "5338288192",
+          "gid": "7753401409334144897",
+          "size": "8529774811"
+        }
+      }
+    },
+    "950561": {
+      "dlcappid": "950561",
+      "manifests": {
+        "public": {
+          "download": "5203764112",
+          "gid": "1756984569382820341",
+          "size": "7765516220"
+        }
+      }
+    },
+    "950562": {
+      "dlcappid": "950562",
+      "manifests": {
+        "public": {
+          "download": "1557411776",
+          "gid": "6913276646399739317",
+          "size": "2438426649"
+        }
+      }
+    },
+    "957695": {
+      "dlcappid": "957695",
+      "manifests": {
+        "public": {
+          "download": "9474908768",
+          "gid": "984705860707264944",
+          "size": "14533626250"
+        }
+      }
+    },
+    "957696": {
+      "dlcappid": "957696",
+      "manifests": {
+        "public": {
+          "download": "8221462496",
+          "gid": "7720486227841370037",
+          "size": "13647837772"
+        }
+      }
+    },
+    "957730": {
+      "dlcappid": "957730",
+      "manifests": {
+        "public": {
+          "download": "2972499696",
+          "gid": "8042561581938616126",
+          "size": "4778479618"
+        }
+      }
+    },
+    "957731": {
+      "dlcappid": "957731",
+      "manifests": {
+        "public": {
+          "download": "3274312992",
+          "gid": "2034112723418130647",
+          "size": "5193633503"
+        }
+      }
+    },
+    "957733": {
+      "dlcappid": "957733",
+      "manifests": {
+        "public": {
+          "download": "1359914144",
+          "gid": "7946717522418176992",
+          "size": "2304765654"
+        }
+      }
+    },
+    "957735": {
+      "dlcappid": "957735",
+      "manifests": {
+        "public": {
+          "download": "1708442272",
+          "gid": "518604392585475730",
+          "size": "2980529275"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "5704113",
+        "timebuildupdated": "1603112490",
+        "timeupdated": "1604916611"
+      }
+    },
+    "privatebranches": "1"
+  },
+  "extended": {
+    "developer": "IO Interactive A/S",
+    "dlcavailableonstore": "1",
+    "homepage": "http://www.hitman.com/",
+    "listofdlc": "950540,950550,950551,950552,950553,950554,950555,950556,950557,950558,950559,950560,950561,950562,953090,953091,953092,953093,953094,953095,953096,957690,957693,957694,957695,957696,957697,957698,957730,957731,957733,957735,960831,960832,1083220,1131050",
+    "publisher": "IO Interactive A/S"
+  },
+  "ufs": {
+    "maxnumfiles": "100",
+    "quota": "256000000"
+  }
+}

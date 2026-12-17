@@ -1,0 +1,212 @@
+{
+  "appid": "1131050",
+  "parent": "863550",
+  "name": "HITMAN 2 - Silver to Gold Upgrade",
+  "store": {
+    "type": "dlc",
+    "name": "HITMAN 2 - Silver to Gold Upgrade",
+    "steam_appid": 1131050,
+    "required_age": 0,
+    "is_free": false,
+    "controller_support": "full",
+    "detailed_description": "The HITMAN 2 - Silver to Gold Upgrade is the perfect solution for Silver Edition owners that want to access all content included in the HITMAN 2 Expansion Pass.<br />\r\n<br />\r\nDownloading this item grants access to all of the content included in Expansion Pack 2 and essentially upgrades Silver Edition owners to Gold Edition owners.",
+    "about_the_game": "The HITMAN 2 - Silver to Gold Upgrade is the perfect solution for Silver Edition owners that want to access all content included in the HITMAN 2 Expansion Pass.<br />\r\n<br />\r\nDownloading this item grants access to all of the content included in Expansion Pack 2 and essentially upgrades Silver Edition owners to Gold Edition owners.",
+    "short_description": "The HITMAN 2 - Silver to Gold Upgrade is the perfect solution for Silver Edition owners that want to access all content included in the HITMAN 2 Expansion Pass. This item is only intended for owners of the HITMAN 2 Silver Edition ONLY.",
+    "fullgame": {
+      "appid": "863550",
+      "name": "HITMAN™ 2"
+    },
+    "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Spanish - Latin America, Traditional Chinese<br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/header.jpg?t=1674755761",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/capsule_231x87.jpg?t=1674755761",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/capsule_184x69.jpg?t=1674755761",
+    "website": "http://www.hitman.com/",
+    "pc_requirements": {
+      "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> OS 64-bit Windows 7<br></li><li><strong>Processor:</strong> Intel CPU Core i5-2500K 3.3GHz / AMD CPU Phenom II X4 940<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 660 / Radeon HD 7870<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 60 GB available space</li></ul>",
+      "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> OS 64-bit Windows 10<br></li><li><strong>Processor:</strong> Intel CPU Core i7 4790 4 GHz<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GPU GeForce GTX 1070 / AMD GPU Radeon RX Vega 56 8GB<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 60 GB available space</li></ul>"
+    },
+    "mac_requirements": [],
+    "linux_requirements": [],
+    "legal_notice": "HITMAN™ 2 © 2018 IO Interactive A/S. IO Interactive, IOI logos, HITMAN 2, HITMAN 2 logos, and WORLD OF ASSASSINATION are trademarks or registered trademarks owned by or exclusively licensed to IO Interactive A/S. Distributed by Warner Bros. Home Entertainment Inc. All other trademarks are the property of their respective owners. All rights reserved.",
+    "developers": [
+      "IO Interactive A/S"
+    ],
+    "package_groups": [],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      {
+        "id": 2,
+        "description": "Single-player"
+      },
+      {
+        "id": 36,
+        "description": "Online PvP"
+      },
+      {
+        "id": 38,
+        "description": "Online Co-op"
+      },
+      {
+        "id": 21,
+        "description": "Downloadable Content"
+      },
+      {
+        "id": 22,
+        "description": "Steam Achievements"
+      },
+      {
+        "id": 28,
+        "description": "Full controller support"
+      },
+      {
+        "id": 23,
+        "description": "Steam Cloud"
+      },
+      {
+        "id": 62,
+        "description": "Family Sharing"
+      }
+    ],
+    "genres": [
+      {
+        "id": "1",
+        "description": "Action"
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 0,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_770da45ce9fb743450972f5a0606375ee81d2d30.600x338.jpg?t=1674755761",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_770da45ce9fb743450972f5a0606375ee81d2d30.1920x1080.jpg?t=1674755761"
+      },
+      {
+        "id": 1,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_43f017390e0acf7913b501512149f29b97e5c9b7.600x338.jpg?t=1674755761",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_43f017390e0acf7913b501512149f29b97e5c9b7.1920x1080.jpg?t=1674755761"
+      },
+      {
+        "id": 2,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_e5b18f60645f90df4eea82625fd7407d6ddcfd31.600x338.jpg?t=1674755761",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_e5b18f60645f90df4eea82625fd7407d6ddcfd31.1920x1080.jpg?t=1674755761"
+      },
+      {
+        "id": 3,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_e8f619e5b71d899179eca8ed30b654e129c19207.600x338.jpg?t=1674755761",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_e8f619e5b71d899179eca8ed30b654e129c19207.1920x1080.jpg?t=1674755761"
+      },
+      {
+        "id": 4,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_1ecc436082f7600a455e468d6c7e2afc8400eaf0.600x338.jpg?t=1674755761",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_1ecc436082f7600a455e468d6c7e2afc8400eaf0.1920x1080.jpg?t=1674755761"
+      },
+      {
+        "id": 5,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_eebf8ad920343eb09962a5ace5faefefdd6e1b91.600x338.jpg?t=1674755761",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_eebf8ad920343eb09962a5ace5faefefdd6e1b91.1920x1080.jpg?t=1674755761"
+      },
+      {
+        "id": 6,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_66d9583fba2d254326c533059560fbd81dd54c84.600x338.jpg?t=1674755761",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_66d9583fba2d254326c533059560fbd81dd54c84.1920x1080.jpg?t=1674755761"
+      },
+      {
+        "id": 7,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_f17c3ccb3993fb4f4d802e91457c4681102188b7.600x338.jpg?t=1674755761",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/ss_f17c3ccb3993fb4f4d802e91457c4681102188b7.1920x1080.jpg?t=1674755761"
+      }
+    ],
+    "release_date": {
+      "coming_soon": false,
+      "date": "Jul 30, 2019"
+    },
+    "support_info": {
+      "url": "http://support.wbgames.com",
+      "email": "support@wbgames.com or Wbgames.intsupport@warnerbros.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/1131050?t=1674755761",
+    "background_raw": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1131050/page_bg_raw.jpg?t=1674755761",
+    "content_descriptors": {
+      "ids": [
+        2,
+        5
+      ],
+      "notes": "This Game may contain content not appropriate for all ages, or may not be appropriate for viewing at work: Frequent Violence or Gore, General Mature Content."
+    },
+    "ratings": {
+      "esrb": {
+        "rating": "m",
+        "descriptors": "Blood\r\nIntense Violence\r\nStrong Language\r\nUse of Drugs and Alcohol\r\nUsers Interact\r\nIn-Game Purchases",
+        "required_age": "17"
+      },
+      "pegi": {
+        "rating": "18",
+        "descriptors": "Violence\r\nBad Language",
+        "required_age": "18"
+      },
+      "usk": {
+        "rating": "18",
+        "use_age_gate": "true",
+        "required_age": "18"
+      },
+      "oflc": {
+        "rating": "ma15",
+        "descriptors": "Strong Violence\r\nOnline Interactivity",
+        "use_age_gate": "true",
+        "required_age": "15"
+      },
+      "nzoflc": {
+        "rating": "r18",
+        "descriptors": "Violence and content that may disturb",
+        "use_age_gate": "true",
+        "required_age": "18"
+      },
+      "cero": {
+        "rating": "z",
+        "descriptors": "Violence\r\nCrime",
+        "required_age": "18"
+      },
+      "kgrb": {
+        "rating": "18",
+        "descriptors": "Violence\r\nLanguage\r\nAlcohol\r\nTobacco\r\nDrug\r\nCrime",
+        "use_age_gate": "true",
+        "required_age": "18"
+      },
+      "dejus": {
+        "rating": "18",
+        "descriptors": "Drogas\r\nLinguagem Imprópria\r\nViolência Extrema",
+        "required_age": "18"
+      },
+      "fpb": {
+        "rating": "18",
+        "descriptors": "Substance abuse\r\nLanguage\r\nViolence\r\nCompetitive intensity",
+        "use_age_gate": "true",
+        "required_age": "18"
+      },
+      "csrr": {
+        "rating": "R",
+        "descriptors": "Violence\r\nTobacco &amp; Alcohol\r\nDrugs\r\nImproper Language\r\nAnt-social",
+        "required_age": "18"
+      },
+      "crl": {
+        "rating": "18",
+        "use_age_gate": "true",
+        "required_age": "18"
+      },
+      "mda": {
+        "rating": "M18",
+        "descriptors": "Violence\r\nDrug Use",
+        "use_age_gate": "true",
+        "required_age": "18"
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "steam_store",
+    "full_appinfo": false,
+    "source": "https://store.steampowered.com/api/appdetails?appids=1131050&cc=us&l=english"
+  }
+}

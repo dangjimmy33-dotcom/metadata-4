@@ -1,0 +1,102 @@
+{
+  "_change_number": 35211181,
+  "_missing_token": false,
+  "_sha": "2f3ef4ee3bb4d79b8111762a83a85c4a712a342a",
+  "_size": 1880,
+  "appid": "950559",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {
+      "0": {
+        "name": "IO Interactive A/S",
+        "type": "developer"
+      },
+      "1": {
+        "name": "IO Interactive A/S",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_2": "1",
+      "category_62": "1"
+    },
+    "content_descriptors": {
+      "0": "2",
+      "1": "5"
+    },
+    "content_descriptors_including_dlc": {
+      "0": "2",
+      "1": "5"
+    },
+    "gameid": "950559",
+    "genres": {
+      "0": "1"
+    },
+    "header_image": {
+      "english": "header.jpg"
+    },
+    "metacritic_name": "HITMAN 2 DLC10",
+    "name": "HITMAN™ 2 - Mumbai",
+    "osarch": "",
+    "oslist": "windows",
+    "parent": "863550",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "74",
+    "review_score": "6",
+    "small_capsule": {
+      "english": "capsule_231x87.jpg"
+    },
+    "steam_release_date": "1541786400",
+    "store_asset_mtime": "1565768739",
+    "store_screenshot": "ss_0b29aed0a3e6995b2749bd58f36969a3a514c17d.jpg",
+    "store_tags": {
+      "0": "19",
+      "1": "4345",
+      "2": "4667"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "IO Interactive A/S",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "863550",
+    "mustownapptopurchase": "863550",
+    "publisher": "IO Interactive A/S"
+  }
+}
