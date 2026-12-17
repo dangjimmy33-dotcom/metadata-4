@@ -1,7 +1,7 @@
 {
-  "updated_at": 1797350140,
-  "total_games": 29,
-  "total_dlcs": 281,
+  "updated_at": 1797479783,
+  "total_games": 30,
+  "total_dlcs": 289,
   "games": {
     "1038250": [
       "1363540",
@@ -227,6 +227,16 @@
     ],
     "3629430": [
       "5307520"
+    ],
+    "368260": [
+      "1712442",
+      "1922631",
+      "1922632",
+      "1922633",
+      "1922634",
+      "2074340",
+      "2100870",
+      "2100871"
     ],
     "377160": [
       "404090",
@@ -1315,6 +1325,15 @@
       "store_visible": false,
       "metadata_file": "1038250/DLCs/1690420.json"
     },
+    "1712442": {
+      "appid": "1712442",
+      "name": "Doctor Strange Defenders Skin",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1712442/header.jpg",
+      "parent": "368260",
+      "store_visible": false,
+      "metadata_file": "368260/DLCs/1712442.json",
+      "metadata_status": "appinfo"
+    },
     "1781320": {
       "appid": "1781320",
       "name": "AppID 1781320",
@@ -1323,6 +1342,42 @@
       "store_visible": false,
       "metadata_file": "1172620/DLCs/1781320.json",
       "metadata_status": "parent_appinfo"
+    },
+    "1922631": {
+      "appid": "1922631",
+      "name": "Marvel's Midnight Suns - The Good, the Bad, and the Undead",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1922631/header.jpg",
+      "parent": "368260",
+      "store_visible": false,
+      "metadata_file": "368260/DLCs/1922631.json",
+      "metadata_status": "appinfo"
+    },
+    "1922632": {
+      "appid": "1922632",
+      "name": "Marvel's Midnight Suns - Redemption",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1922632/header.jpg",
+      "parent": "368260",
+      "store_visible": false,
+      "metadata_file": "368260/DLCs/1922632.json",
+      "metadata_status": "appinfo"
+    },
+    "1922633": {
+      "appid": "1922633",
+      "name": "Marvel's Midnight Suns - The Hunger",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1922633/header.jpg",
+      "parent": "368260",
+      "store_visible": false,
+      "metadata_file": "368260/DLCs/1922633.json",
+      "metadata_status": "appinfo"
+    },
+    "1922634": {
+      "appid": "1922634",
+      "name": "Marvel's Midnight Suns - Blood Storm",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1922634/header.jpg",
+      "parent": "368260",
+      "store_visible": false,
+      "metadata_file": "368260/DLCs/1922634.json",
+      "metadata_status": "appinfo"
     },
     "1928780": {
       "appid": "1928780",
@@ -1340,6 +1395,33 @@
       "parent": "513710",
       "store_visible": false,
       "metadata_file": "513710/DLCs/1990860.json"
+    },
+    "2074340": {
+      "appid": "2074340",
+      "name": "Marvel's Midnight Suns Season Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2074340/header.jpg",
+      "parent": "368260",
+      "store_visible": false,
+      "metadata_file": "368260/DLCs/2074340.json",
+      "metadata_status": "appinfo"
+    },
+    "2100870": {
+      "appid": "2100870",
+      "name": "Digital Deluxe+ Edition Skins",
+      "image": "",
+      "parent": "368260",
+      "store_visible": false,
+      "metadata_file": "368260/DLCs/2100870.json",
+      "metadata_status": "appinfo"
+    },
+    "2100871": {
+      "appid": "2100871",
+      "name": "Legendary Edition Skins",
+      "image": "",
+      "parent": "368260",
+      "store_visible": false,
+      "metadata_file": "368260/DLCs/2100871.json",
+      "metadata_status": "appinfo"
     },
     "2307680": {
       "appid": "2307680",
@@ -2725,6 +2807,14 @@
       "discovered": 5,
       "stored": 5,
       "full_appinfo": 5,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "368260": {
+      "discovered": 8,
+      "stored": 8,
+      "full_appinfo": 8,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []
