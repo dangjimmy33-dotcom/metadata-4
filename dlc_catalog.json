@@ -1,7 +1,7 @@
 {
-  "updated_at": 1797480823,
-  "total_games": 31,
-  "total_dlcs": 325,
+  "updated_at": 1797520346,
+  "total_games": 32,
+  "total_dlcs": 331,
   "games": {
     "1038250": [
       "1363540",
@@ -59,6 +59,14 @@
       "3870270",
       "4030960",
       "4031830"
+    ],
+    "1601580": [
+      "2791490",
+      "2791500",
+      "2791510",
+      "4065430",
+      "4124750",
+      "4124760"
     ],
     "1888160": [
       "2308560",
@@ -2063,6 +2071,33 @@
       "metadata_file": "2290180/DLCs/2735810.json",
       "metadata_status": "appinfo"
     },
+    "2791490": {
+      "appid": "2791490",
+      "name": "Frostpunk 2: Digital Artbook & “Warm Flesh” Novella",
+      "image": "",
+      "parent": "1601580",
+      "store_visible": false,
+      "metadata_file": "1601580/DLCs/2791490.json",
+      "metadata_status": "appinfo"
+    },
+    "2791500": {
+      "appid": "2791500",
+      "name": "Frostpunk 2: “Captain's Hall” In-game Item",
+      "image": "",
+      "parent": "1601580",
+      "store_visible": false,
+      "metadata_file": "1601580/DLCs/2791500.json",
+      "metadata_status": "appinfo"
+    },
+    "2791510": {
+      "appid": "2791510",
+      "name": "Frostpunk 2: Fractured Utopias",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2791510/abe2c807b92ba93a16bbaa5e14b54f9db3ebb07c/header.jpg",
+      "parent": "1601580",
+      "store_visible": false,
+      "metadata_file": "1601580/DLCs/2791510.json",
+      "metadata_status": "appinfo"
+    },
     "2813000": {
       "appid": "2813000",
       "name": "Dead Island 2 - Memories of Banoi Pack",
@@ -2784,6 +2819,15 @@
       "store_visible": false,
       "metadata_file": "513710/DLCs/4062860.json"
     },
+    "4065430": {
+      "appid": "4065430",
+      "name": "Frostpunk 2: Deluxe Edition Upgrade",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4065430/242383fb0ce3a875daed2c28630dd0c0baf2cb8a/header.jpg",
+      "parent": "1601580",
+      "store_visible": false,
+      "metadata_file": "1601580/DLCs/4065430.json",
+      "metadata_status": "appinfo"
+    },
     "4112550": {
       "appid": "4112550",
       "name": "REANIMAL – Season Pass",
@@ -2824,6 +2868,24 @@
       "parent": "4032350",
       "store_visible": false,
       "metadata_file": "4032350/DLCs/4115150.json"
+    },
+    "4124750": {
+      "appid": "4124750",
+      "name": "Frostpunk 2: Breach of Trust",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4124750/d5523d62be622be123e70b85fc50cc3f90d575ad/header.jpg",
+      "parent": "1601580",
+      "store_visible": false,
+      "metadata_file": "1601580/DLCs/4124750.json",
+      "metadata_status": "appinfo"
+    },
+    "4124760": {
+      "appid": "4124760",
+      "name": "Frostpunk 2: The Surge",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4124760/d1675cb3d6d8baed9e6909612effaf3a3dae42e6/header.jpg",
+      "parent": "1601580",
+      "store_visible": false,
+      "metadata_file": "1601580/DLCs/4124760.json",
+      "metadata_status": "appinfo"
     },
     "4126740": {
       "appid": "4126740",
@@ -3187,6 +3249,14 @@
       "full_appinfo": 9,
       "steam_store": 4,
       "parent_appinfo": 23,
+      "missing_files": []
+    },
+    "1601580": {
+      "discovered": 6,
+      "stored": 6,
+      "full_appinfo": 6,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }

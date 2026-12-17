@@ -1,0 +1,27 @@
+{
+  "_change_number": 35215262,
+  "_missing_token": false,
+  "_sha": "6b9c43c7d557dd601f0df79cb08355cce0a961d7",
+  "_size": 449,
+  "appid": "2791490",
+  "common": {
+    "associations": {},
+    "gameid": "2791490",
+    "name": "Frostpunk 2: Digital Artbook & “Warm Flesh” Novella ",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "1601580",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "9",
+      "1": "599"
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "1601580",
+    "mustownapptopurchase": "1601580"
+  }
+}

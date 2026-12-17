@@ -1,0 +1,45 @@
+{
+  "_change_number": 41787153,
+  "_missing_token": false,
+  "_sha": "3d94e94e1a17bddff42d33398c7de11b87208132",
+  "_size": 728,
+  "appid": "2791500",
+  "common": {
+    "associations": {},
+    "gameid": "2791500",
+    "name": "Frostpunk 2: “Captain's Hall” In-game Item",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows,macos",
+    "parent": "1601580",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "9",
+      "1": "4328",
+      "10": "113",
+      "11": "4166",
+      "12": "6426",
+      "13": "5230",
+      "14": "26921",
+      "15": "220585",
+      "16": "1756",
+      "17": "4667",
+      "18": "9803",
+      "19": "1721",
+      "2": "1662",
+      "3": "8945",
+      "4": "599",
+      "5": "3835",
+      "6": "4182",
+      "7": "1777",
+      "8": "12472",
+      "9": "7332"
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "1601580",
+    "mustownapptopurchase": "1601580"
+  }
+}

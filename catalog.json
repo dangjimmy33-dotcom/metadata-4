@@ -1344,6 +1344,83 @@
     "added_ts": 1795884771
   },
   {
+    "id": "game-1601580",
+    "appid": 1601580,
+    "name": "Frostpunk 2",
+    "developer": "11 bit studios",
+    "publisher": "11 bit studios",
+    "installdir": "Frostpunk2",
+    "launch_exes": [
+      "Frostpunk2.exe",
+      "Frostpunk2.app"
+    ],
+    "launch_exe": "Frostpunk2.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "27439368",
+    "has_metadata": true,
+    "depot_base": 1601581,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1601580/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1601580/007da062f14cdb5435b20eebda6e14789cb4cbee/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "27439368",
+        "branch": "public Hotfix 1.7.0 ver. 698730",
+        "label": "public Hotfix 1.7.0 ver. 698730 - Build 27439368 (12/16/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228988",
+          "228989",
+          "228990",
+          "1601581",
+          "1601582",
+          "1601583",
+          "1601584",
+          "2791490",
+          "2791500",
+          "2791510",
+          "4124750",
+          "4124760"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1797520340
+  },
+  {
     "id": "game-1888160",
     "appid": 1888160,
     "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
