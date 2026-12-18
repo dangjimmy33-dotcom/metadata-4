@@ -1421,6 +1421,77 @@
     "added_ts": 1797520340
   },
   {
+    "id": "game-1761390",
+    "appid": 1761390,
+    "name": "Hatsune Miku: Project DIVA Mega Mix+",
+    "developer": "SEGA",
+    "publisher": "SEGA",
+    "installdir": "Hatsune Miku Project DIVA Mega Mix Plus",
+    "launch_exes": [
+      "DivaMegaMix.exe"
+    ],
+    "launch_exe": "DivaMegaMix.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "11004484",
+    "has_metadata": true,
+    "depot_base": 1761391,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1761390/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1761390/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "11004484",
+        "branch": "public Mega Mix+ 1.04 Patch Notes",
+        "label": "public Mega Mix+ 1.04 Patch Notes - Build 11004484 (04/14/2023)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "1761391",
+          "1761392",
+          "1761393",
+          "1761394",
+          "1887030",
+          "1887031",
+          "1887032"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1797608791
+  },
+  {
     "id": "game-1875830",
     "appid": 1875830,
     "name": "Shin Megami Tensei V: Vengeance",

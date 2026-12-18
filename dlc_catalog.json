@@ -1,7 +1,7 @@
 {
-  "updated_at": 1797592587,
-  "total_games": 33,
-  "total_dlcs": 338,
+  "updated_at": 1797608796,
+  "total_games": 34,
+  "total_dlcs": 340,
   "games": {
     "1038250": [
       "1363540",
@@ -67,6 +67,10 @@
       "4065430",
       "4124750",
       "4124760"
+    ],
+    "1761390": [
+      "1887030",
+      "1905750"
     ],
     "1875830": [
       "2106500",
@@ -1722,6 +1726,24 @@
       "metadata_file": "1172620/DLCs/1781320.json",
       "metadata_status": "parent_appinfo"
     },
+    "1887030": {
+      "appid": "1887030",
+      "name": "Hatsune Miku: Project DIVA Mega Mix+ Extra Song Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1887030/header.jpg",
+      "parent": "1761390",
+      "store_visible": false,
+      "metadata_file": "1761390/DLCs/1887030.json",
+      "metadata_status": "appinfo"
+    },
+    "1905750": {
+      "appid": "1905750",
+      "name": "Hatsune Miku: Project DIVA Mega Mix+ Item Unlock Key",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1905750/header.jpg",
+      "parent": "1761390",
+      "store_visible": false,
+      "metadata_file": "1761390/DLCs/1905750.json",
+      "metadata_status": "appinfo"
+    },
     "1922631": {
       "appid": "1922631",
       "name": "Marvel's Midnight Suns - The Good, the Bad, and the Undead",
@@ -3335,6 +3357,14 @@
       "discovered": 7,
       "stored": 7,
       "full_appinfo": 7,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "1761390": {
+      "discovered": 2,
+      "stored": 2,
+      "full_appinfo": 2,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []
