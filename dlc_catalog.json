@@ -1,7 +1,7 @@
 {
-  "updated_at": 1797609922,
-  "total_games": 35,
-  "total_dlcs": 343,
+  "updated_at": 1797611012,
+  "total_games": 36,
+  "total_dlcs": 355,
   "games": {
     "1038250": [
       "1363540",
@@ -49,6 +49,20 @@
     "12120": [
       "389110",
       "389550"
+    ],
+    "1238820": [
+      "1238830",
+      "1238831",
+      "1278130",
+      "1278131",
+      "1278133",
+      "1278134",
+      "1278310",
+      "1278311",
+      "1278312",
+      "1278313",
+      "1278314",
+      "1278315"
     ],
     "1451190": [
       "2900100",
@@ -1589,6 +1603,114 @@
       "parent": "1172380",
       "store_visible": false,
       "metadata_file": "1172380/DLCs/1192320.json"
+    },
+    "1238830": {
+      "appid": "1238830",
+      "name": "Battlefield 3™ Premium Edition - Key",
+      "image": "",
+      "parent": "1238820",
+      "store_visible": false,
+      "metadata_file": "1238820/DLCs/1238830.json",
+      "metadata_status": "appinfo"
+    },
+    "1238831": {
+      "appid": "1238831",
+      "name": "Battlefield 3™ The Ultimate Shortcut Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238831/header.jpg",
+      "parent": "1238820",
+      "store_visible": false,
+      "metadata_file": "1238820/DLCs/1238831.json",
+      "metadata_status": "appinfo"
+    },
+    "1278130": {
+      "appid": "1278130",
+      "name": "Battlefield 3 Premium Edition - Key",
+      "image": "",
+      "parent": "1238820",
+      "store_visible": false,
+      "metadata_file": "1238820/DLCs/1278130.json",
+      "metadata_status": "appinfo"
+    },
+    "1278131": {
+      "appid": "1278131",
+      "name": "Battlefield 3 Limited Edition - Key",
+      "image": "",
+      "parent": "1238820",
+      "store_visible": false,
+      "metadata_file": "1238820/DLCs/1278131.json",
+      "metadata_status": "appinfo"
+    },
+    "1278133": {
+      "appid": "1278133",
+      "name": "Battlefield 3™ Promotional Items",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1278133/header.jpg",
+      "parent": "1238820",
+      "store_visible": false,
+      "metadata_file": "1238820/DLCs/1278133.json",
+      "metadata_status": "appinfo"
+    },
+    "1278134": {
+      "appid": "1278134",
+      "name": "Battlefield 3™ SPECACT Kit & Dog Tag Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1278134/header.jpg",
+      "parent": "1238820",
+      "store_visible": false,
+      "metadata_file": "1238820/DLCs/1278134.json",
+      "metadata_status": "appinfo"
+    },
+    "1278310": {
+      "appid": "1278310",
+      "name": "Battlefield 3™ Back to Karkand",
+      "image": "",
+      "parent": "1238820",
+      "store_visible": false,
+      "metadata_file": "1238820/DLCs/1278310.json",
+      "metadata_status": "appinfo"
+    },
+    "1278311": {
+      "appid": "1278311",
+      "name": "Battlefield 3™ Welcome Pack",
+      "image": "",
+      "parent": "1238820",
+      "store_visible": false,
+      "metadata_file": "1238820/DLCs/1278311.json",
+      "metadata_status": "appinfo"
+    },
+    "1278312": {
+      "appid": "1278312",
+      "name": "Battlefield 3™ Aftermath",
+      "image": "",
+      "parent": "1238820",
+      "store_visible": false,
+      "metadata_file": "1238820/DLCs/1278312.json",
+      "metadata_status": "appinfo"
+    },
+    "1278313": {
+      "appid": "1278313",
+      "name": "Battlefield 3™ End Game",
+      "image": "",
+      "parent": "1238820",
+      "store_visible": false,
+      "metadata_file": "1238820/DLCs/1278313.json",
+      "metadata_status": "appinfo"
+    },
+    "1278314": {
+      "appid": "1278314",
+      "name": "Battlefield 3™ Close Quarters",
+      "image": "",
+      "parent": "1238820",
+      "store_visible": false,
+      "metadata_file": "1238820/DLCs/1278314.json",
+      "metadata_status": "appinfo"
+    },
+    "1278315": {
+      "appid": "1278315",
+      "name": "Battlefield 3™ Armored Kill",
+      "image": "",
+      "parent": "1238820",
+      "store_visible": false,
+      "metadata_file": "1238820/DLCs/1278315.json",
+      "metadata_status": "appinfo"
     },
     "1363540": {
       "appid": "1363540",
@@ -3405,6 +3527,14 @@
       "discovered": 3,
       "stored": 3,
       "full_appinfo": 3,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "1238820": {
+      "discovered": 12,
+      "stored": 12,
+      "full_appinfo": 12,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []
