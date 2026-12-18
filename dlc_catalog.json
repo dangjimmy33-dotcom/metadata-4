@@ -1,7 +1,7 @@
 {
-  "updated_at": 1797520346,
-  "total_games": 32,
-  "total_dlcs": 331,
+  "updated_at": 1797592587,
+  "total_games": 33,
+  "total_dlcs": 338,
   "games": {
     "1038250": [
       "1363540",
@@ -67,6 +67,15 @@
       "4065430",
       "4124750",
       "4124760"
+    ],
+    "1875830": [
+      "2106500",
+      "2107720",
+      "2107721",
+      "2107722",
+      "2107723",
+      "2107724",
+      "2107725"
     ],
     "1888160": [
       "2308560",
@@ -1793,6 +1802,69 @@
       "metadata_file": "368260/DLCs/2100871.json",
       "metadata_status": "appinfo"
     },
+    "2106500": {
+      "appid": "2106500",
+      "name": "Shin Megami Tensei V: Vengeance - Demon Subquest - Holy Will and Profane Dissent",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2106500/header.jpg",
+      "parent": "1875830",
+      "store_visible": false,
+      "metadata_file": "1875830/DLCs/2106500.json",
+      "metadata_status": "appinfo"
+    },
+    "2107720": {
+      "appid": "2107720",
+      "name": "Shin Megami Tensei V: Vengeance - Demon Subquest - Sakura Cinders of the East",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2107720/header.jpg",
+      "parent": "1875830",
+      "store_visible": false,
+      "metadata_file": "1875830/DLCs/2107720.json",
+      "metadata_status": "appinfo"
+    },
+    "2107721": {
+      "appid": "2107721",
+      "name": "Shin Megami Tensei V: Vengeance - Mitama Dance of Miracles",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2107721/header.jpg",
+      "parent": "1875830",
+      "store_visible": false,
+      "metadata_file": "1875830/DLCs/2107721.json",
+      "metadata_status": "appinfo"
+    },
+    "2107722": {
+      "appid": "2107722",
+      "name": "Shin Megami Tensei V: Vengeance - Mitama Dance of EXP",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2107722/header.jpg",
+      "parent": "1875830",
+      "store_visible": false,
+      "metadata_file": "1875830/DLCs/2107722.json",
+      "metadata_status": "appinfo"
+    },
+    "2107723": {
+      "appid": "2107723",
+      "name": "Shin Megami Tensei V: Vengeance - Mitama Dance of Wealth",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2107723/header.jpg",
+      "parent": "1875830",
+      "store_visible": false,
+      "metadata_file": "1875830/DLCs/2107723.json",
+      "metadata_status": "appinfo"
+    },
+    "2107724": {
+      "appid": "2107724",
+      "name": "Shin Megami Tensei V: Vengeance - Safety Difficulty",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2107724/header.jpg",
+      "parent": "1875830",
+      "store_visible": false,
+      "metadata_file": "1875830/DLCs/2107724.json",
+      "metadata_status": "appinfo"
+    },
+    "2107725": {
+      "appid": "2107725",
+      "name": "Shin Megami Tensei V: Vengeance - 2 Sacred Treasure Sets",
+      "image": "",
+      "parent": "1875830",
+      "store_visible": false,
+      "metadata_file": "1875830/DLCs/2107725.json",
+      "metadata_status": "appinfo"
+    },
     "2307680": {
       "appid": "2307680",
       "name": "Sea of Thieves - Deluxe Edition Pack",
@@ -3255,6 +3327,14 @@
       "discovered": 6,
       "stored": 6,
       "full_appinfo": 6,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "1875830": {
+      "discovered": 7,
+      "stored": 7,
+      "full_appinfo": 7,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []

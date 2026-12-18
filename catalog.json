@@ -1421,6 +1421,74 @@
     "added_ts": 1797520340
   },
   {
+    "id": "game-1875830",
+    "appid": 1875830,
+    "name": "Shin Megami Tensei V: Vengeance",
+    "developer": "ATLUS",
+    "publisher": "SEGA",
+    "installdir": "SMT5V",
+    "launch_exes": [
+      "SMT5V.exe"
+    ],
+    "launch_exe": "SMT5V.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "17140961",
+    "has_metadata": true,
+    "depot_base": 1875831,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1875830/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1875830/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "17140961",
+        "branch": "public",
+        "label": "Public - Build 17140961 (01/27/2025)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228988",
+          "228989",
+          "228990",
+          "1875831"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1797592583
+  },
+  {
     "id": "game-1888160",
     "appid": 1888160,
     "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
