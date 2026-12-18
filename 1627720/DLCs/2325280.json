@@ -1,0 +1,134 @@
+{
+  "_change_number": 26375805,
+  "_missing_token": false,
+  "_sha": "f3628ebaadbdd55e27955acdbbc781747d599c95",
+  "_size": 2366,
+  "appid": "2325280",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "NEOWIZ",
+        "type": "developer"
+      },
+      "1": {
+        "name": "NEOWIZ",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_2": "1",
+      "category_28": "1"
+    },
+    "controller_support": "full",
+    "gameid": "2325280",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "3"
+    },
+    "header_image": {
+      "english": "header.jpg"
+    },
+    "library_assets": {
+      "library_capsule": "en"
+    },
+    "library_assets_full": {
+      "library_capsule": {
+        "image": {
+          "english": "library_600x900.jpg"
+        },
+        "image2x": {
+          "english": "library_600x900_2x.jpg"
+        }
+      }
+    },
+    "name": "Lies of P : Pre-Order Bonus",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "1627720",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "capsule_231x87.jpg"
+    },
+    "steam_release_date": "1695047940",
+    "store_asset_mtime": "1685938715",
+    "store_screenshot": "ss_53e4388dc62233dda106775b15948b642712d879.jpg",
+    "store_tags": {
+      "0": "19",
+      "1": "21",
+      "10": "4231",
+      "11": "4342",
+      "12": "4604",
+      "13": "4711",
+      "14": "29482",
+      "2": "122",
+      "3": "1695",
+      "4": "1697",
+      "5": "1742",
+      "6": "3834",
+      "7": "4166",
+      "8": "4182",
+      "9": "4191"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "NEOWIZ",
+    "dlcforappid": "1627720",
+    "homepage": "https://liesofp.com/",
+    "mustownapptopurchase": "1627720",
+    "publisher": "NEOWIZ"
+  }
+}

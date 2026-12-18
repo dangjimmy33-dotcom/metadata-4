@@ -1,7 +1,7 @@
 {
-  "updated_at": 1797608796,
-  "total_games": 34,
-  "total_dlcs": 340,
+  "updated_at": 1797609922,
+  "total_games": 35,
+  "total_dlcs": 343,
   "games": {
     "1038250": [
       "1363540",
@@ -67,6 +67,11 @@
       "4065430",
       "4124750",
       "4124760"
+    ],
+    "1627720": [
+      "2325280",
+      "2325281",
+      "2848330"
     ],
     "1761390": [
       "1887030",
@@ -1929,6 +1934,24 @@
       "store_visible": false,
       "metadata_file": "513710/DLCs/2321800.json"
     },
+    "2325280": {
+      "appid": "2325280",
+      "name": "Lies of P : Pre-Order Bonus",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2325280/header.jpg",
+      "parent": "1627720",
+      "store_visible": false,
+      "metadata_file": "1627720/DLCs/2325280.json",
+      "metadata_status": "appinfo"
+    },
+    "2325281": {
+      "appid": "2325281",
+      "name": "Lies of P: Prince of Krat Cosmetics Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2325281/8c555e302c15d77cc399ccafa791b711da7ae973/header.jpg",
+      "parent": "1627720",
+      "store_visible": false,
+      "metadata_file": "1627720/DLCs/2325281.json",
+      "metadata_status": "appinfo"
+    },
     "2371620": {
       "appid": "2371620",
       "name": "SCUM Luis Moncada",
@@ -2330,6 +2353,15 @@
       "parent": "513710",
       "store_visible": false,
       "metadata_file": "513710/DLCs/2841840.json"
+    },
+    "2848330": {
+      "appid": "2848330",
+      "name": "Lies of P: Overture",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2848330/header.jpg",
+      "parent": "1627720",
+      "store_visible": false,
+      "metadata_file": "1627720/DLCs/2848330.json",
+      "metadata_status": "appinfo"
     },
     "2900100": {
       "appid": "2900100",
@@ -3365,6 +3397,14 @@
       "discovered": 2,
       "stored": 2,
       "full_appinfo": 2,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "1627720": {
+      "discovered": 3,
+      "stored": 3,
+      "full_appinfo": 3,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []

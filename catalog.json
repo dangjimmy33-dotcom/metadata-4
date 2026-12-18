@@ -1421,6 +1421,76 @@
     "added_ts": 1797520340
   },
   {
+    "id": "game-1627720",
+    "appid": 1627720,
+    "name": "Lies of P",
+    "developer": "NEOWIZ",
+    "publisher": "NEOWIZ",
+    "installdir": "Lies of P",
+    "launch_exes": [
+      "LOP.exe",
+      "LiesofP.app\\contents\\MacOS\\LiesofP",
+      "LiesofP"
+    ],
+    "launch_exe": "LOP.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "25227444",
+    "has_metadata": true,
+    "depot_base": 1627721,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1627720/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "25227444",
+        "branch": "public Update Notes Version 1.14.0.0",
+        "label": "public Update Notes Version 1.14.0.0 - Build 25227444 (09/10/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "1627721",
+          "1627722"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1797609915
+  },
+  {
     "id": "game-1761390",
     "appid": 1761390,
     "name": "Hatsune Miku: Project DIVA Mega Mix+",
