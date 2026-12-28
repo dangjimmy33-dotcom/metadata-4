@@ -1,0 +1,22 @@
+{
+  "appid": "229632",
+  "parent": "222480",
+  "name": "",
+  "parent_depots": {
+    "229632": {
+      "dlcappid": "229632",
+      "manifests": {
+        "public": {
+          "download": "97512512",
+          "gid": "5610201632971379408",
+          "size": "103731165"
+        }
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "222480/222480.json"
+  }
+}

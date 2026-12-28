@@ -1,7 +1,7 @@
 {
-  "updated_at": 1798466664,
-  "total_games": 37,
-  "total_dlcs": 387,
+  "updated_at": 1798466919,
+  "total_games": 38,
+  "total_dlcs": 396,
   "games": {
     "1038250": [
       "1363540",
@@ -163,6 +163,17 @@
       "282516",
       "324020",
       "324030"
+    ],
+    "222480": [
+      "229621",
+      "229622",
+      "229626",
+      "229627",
+      "229628",
+      "229629",
+      "229630",
+      "229631",
+      "229632"
     ],
     "2290180": [
       "2389390",
@@ -689,6 +700,87 @@
       "parent": "208480",
       "store_visible": false,
       "metadata_file": "208480/DLCs/227148.json"
+    },
+    "229621": {
+      "appid": "229621",
+      "name": "RE Rev. / BH REV. UE: Upgrade Parts: \"Resistance Set\"",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/229621/header.jpg",
+      "parent": "222480",
+      "store_visible": false,
+      "metadata_file": "222480/DLCs/229621.json",
+      "metadata_status": "appinfo"
+    },
+    "229622": {
+      "appid": "229622",
+      "name": "RE Rev. / BH REV. UE: Upgrade Parts: \"Enhancement Set\"",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/229622/header.jpg",
+      "parent": "222480",
+      "store_visible": false,
+      "metadata_file": "222480/DLCs/229622.json",
+      "metadata_status": "appinfo"
+    },
+    "229626": {
+      "appid": "229626",
+      "name": "RE Rev. / BH REV. UE: RAID Outfit: \"LADY HUNK\"",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/229626/header.jpg",
+      "parent": "222480",
+      "store_visible": false,
+      "metadata_file": "222480/DLCs/229626.json",
+      "metadata_status": "appinfo"
+    },
+    "229627": {
+      "appid": "229627",
+      "name": "RE Rev. / BH REV. UE: RAID Outfit: \"Rachael Ooze\"",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/229627/header.jpg",
+      "parent": "222480",
+      "store_visible": false,
+      "metadata_file": "222480/DLCs/229627.json",
+      "metadata_status": "appinfo"
+    },
+    "229628": {
+      "appid": "229628",
+      "name": "RE Rev. / BH REV. UE: Weapon: Parker's Government + Custom Part: \"FBC\"",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/229628/header.jpg",
+      "parent": "222480",
+      "store_visible": false,
+      "metadata_file": "222480/DLCs/229628.json",
+      "metadata_status": "appinfo"
+    },
+    "229629": {
+      "appid": "229629",
+      "name": "RE Rev. / BH REV. UE: Weapon: Jessica's G18 + Custom Part: \"BSAA\"",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/229629/header.jpg",
+      "parent": "222480",
+      "store_visible": false,
+      "metadata_file": "222480/DLCs/229629.json",
+      "metadata_status": "appinfo"
+    },
+    "229630": {
+      "appid": "229630",
+      "name": "RE Rev. / BH REV. UE: Weapon: Jill's Samurai Edge + Custom Part: \"S.T.A.R.S.\"",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/229630/header.jpg",
+      "parent": "222480",
+      "store_visible": false,
+      "metadata_file": "222480/DLCs/229630.json",
+      "metadata_status": "appinfo"
+    },
+    "229631": {
+      "appid": "229631",
+      "name": "AppID 229631",
+      "image": "",
+      "parent": "222480",
+      "store_visible": false,
+      "metadata_file": "222480/DLCs/229631.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "229632": {
+      "appid": "229632",
+      "name": "AppID 229632",
+      "image": "",
+      "parent": "222480",
+      "store_visible": false,
+      "metadata_file": "222480/DLCs/229632.json",
+      "metadata_status": "parent_appinfo"
     },
     "268560": {
       "appid": "268560",
@@ -3867,6 +3959,14 @@
       "full_appinfo": 32,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "222480": {
+      "discovered": 9,
+      "stored": 9,
+      "full_appinfo": 7,
+      "steam_store": 0,
+      "parent_appinfo": 2,
       "missing_files": []
     }
   }
