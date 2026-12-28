@@ -1,7 +1,7 @@
 {
-  "updated_at": 1797611012,
-  "total_games": 36,
-  "total_dlcs": 355,
+  "updated_at": 1798466664,
+  "total_games": 37,
+  "total_dlcs": 387,
   "games": {
     "1038250": [
       "1363540",
@@ -314,6 +314,40 @@
       "418730",
       "418740",
       "419100"
+    ],
+    "3932890": [
+      "4090950",
+      "4090970",
+      "4090980",
+      "4091290",
+      "4229530",
+      "4229540",
+      "4407420",
+      "4407430",
+      "4490930",
+      "4531790",
+      "4531800",
+      "4531810",
+      "4531820",
+      "4531830",
+      "4531840",
+      "4531850",
+      "4531860",
+      "4531870",
+      "4531890",
+      "4531900",
+      "4531910",
+      "4531920",
+      "4531930",
+      "4531940",
+      "4531950",
+      "4531960",
+      "4531970",
+      "4589090",
+      "4589100",
+      "4764340",
+      "4764350",
+      "4898900"
     ],
     "4032350": [
       "4041510",
@@ -3076,6 +3110,42 @@
       "metadata_file": "1601580/DLCs/4065430.json",
       "metadata_status": "appinfo"
     },
+    "4090950": {
+      "appid": "4090950",
+      "name": "Escape from Tarkov: Left Behind - Expansion Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4090950/d9de93f2325b2f639aec12fa3bb49e5d058f0424/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4090950.json",
+      "metadata_status": "appinfo"
+    },
+    "4090970": {
+      "appid": "4090970",
+      "name": "Escape from Tarkov: Prepare for Escape - Expansion Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4090970/9a83804a012fd4e5dff2dad41670d14125c30a34/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4090970.json",
+      "metadata_status": "appinfo"
+    },
+    "4090980": {
+      "appid": "4090980",
+      "name": "Escape From Tarkov: The Unheard - Expansion Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4090980/32ad3f1bc20ec2555326e3963f663199b6afaa4f/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4090980.json",
+      "metadata_status": "appinfo"
+    },
+    "4091290": {
+      "appid": "4091290",
+      "name": "Escape from Tarkov: PVE Zone",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4091290/62e262392dea665e8b507f423d04c8e14eaf6d9e/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4091290.json",
+      "metadata_status": "appinfo"
+    },
     "4112550": {
       "appid": "4112550",
       "name": "REANIMAL – Season Pass",
@@ -3152,6 +3222,24 @@
       "store_visible": false,
       "metadata_file": "513710/DLCs/4139450.json"
     },
+    "4229530": {
+      "appid": "4229530",
+      "name": "Escape from Tarkov: USEC - Gold Squadron",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4229530/aff1587dae01f46aa38426ad417455219b8e8987/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4229530.json",
+      "metadata_status": "appinfo"
+    },
+    "4229540": {
+      "appid": "4229540",
+      "name": "Escape from Tarkov: BEAR - Senezh",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4229540/61f4227768b7439ae88397fff55be5dcb176f7e4/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4229540.json",
+      "metadata_status": "appinfo"
+    },
     "4351720": {
       "appid": "4351720",
       "name": "REANIMAL - Full Game",
@@ -3187,6 +3275,24 @@
       "metadata_file": "1172620/DLCs/4373370.json",
       "metadata_status": "appinfo"
     },
+    "4407420": {
+      "appid": "4407420",
+      "name": "Escape from Tarkov: BEAR - Arktika",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4407420/d1399f8e071ccbe54185e5681d6245acd9f40e05/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4407420.json",
+      "metadata_status": "appinfo"
+    },
+    "4407430": {
+      "appid": "4407430",
+      "name": "Escape from Tarkov: USEC - Fahrenheit",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4407430/df1945b4c5ce31cf2609b2f480b9f4c40d055373/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4407430.json",
+      "metadata_status": "appinfo"
+    },
     "4407660": {
       "appid": "4407660",
       "name": "EA SPORTS FC™ 27 Lite",
@@ -3194,6 +3300,15 @@
       "parent": "4407750",
       "store_visible": false,
       "metadata_file": "4407750/DLCs/4407660.json",
+      "metadata_status": "appinfo"
+    },
+    "4490930": {
+      "appid": "4490930",
+      "name": "Escape from Tarkov: TarCoin Ingame Currency",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4490930/0200cf85c6d46a3f2d10bd8060705c1e787fc1a7/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4490930.json",
       "metadata_status": "appinfo"
     },
     "4508860": {
@@ -3294,6 +3409,186 @@
       "store_visible": false,
       "metadata_file": "513710/DLCs/4529160.json"
     },
+    "4531790": {
+      "appid": "4531790",
+      "name": "Escape from Tarkov: BEAR - Classic",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531790/3be27ab911889c75e015f0d9c14886da2a989150/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531790.json",
+      "metadata_status": "appinfo"
+    },
+    "4531800": {
+      "appid": "4531800",
+      "name": "Escape from Tarkov: BEAR - Cyclone",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531800/6aa99e68e2a3cac95ccb8c7c4cb2b6d18a898767/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531800.json",
+      "metadata_status": "appinfo"
+    },
+    "4531810": {
+      "appid": "4531810",
+      "name": "Escape from Tarkov: BEAR - G99",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531810/65fde1dbb59fef2b22c1fad23788472543c13dff/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531810.json",
+      "metadata_status": "appinfo"
+    },
+    "4531820": {
+      "appid": "4531820",
+      "name": "Escape from Tarkov: BEAR - Instructor",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531820/1f2da188a59dd6b8706dbbf8caec023bcea2ac94/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531820.json",
+      "metadata_status": "appinfo"
+    },
+    "4531830": {
+      "appid": "4531830",
+      "name": "Escape from Tarkov: BEAR - Morozko",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531830/72d47a26997230b6ef99e70d06e9e43d79a9eeaf/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531830.json",
+      "metadata_status": "appinfo"
+    },
+    "4531840": {
+      "appid": "4531840",
+      "name": "Escape from Tarkov: BEAR - Nord",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531840/615d313ef7322fd1cbb1c9c80a11bfec37cfc719/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531840.json",
+      "metadata_status": "appinfo"
+    },
+    "4531850": {
+      "appid": "4531850",
+      "name": "Escape from Tarkov: BEAR - Oldschool",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531850/9088cd2ca9a4c0153b9e67bd5276cefd92eca18f/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531850.json",
+      "metadata_status": "appinfo"
+    },
+    "4531860": {
+      "appid": "4531860",
+      "name": "Escape from Tarkov: BEAR - Vacation",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531860/ccf796396feea8067a61643b8c89c623a3d1747c/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531860.json",
+      "metadata_status": "appinfo"
+    },
+    "4531870": {
+      "appid": "4531870",
+      "name": "Escape from Tarkov: BEAR - Zaslon",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531870/b784de734d3f141d0e4f994975bf09d579aa5556/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531870.json",
+      "metadata_status": "appinfo"
+    },
+    "4531890": {
+      "appid": "4531890",
+      "name": "Escape from Tarkov: USEC - Day off",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531890/92be5443a51bb675497a0fe631fe27b2fc307531/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531890.json",
+      "metadata_status": "appinfo"
+    },
+    "4531900": {
+      "appid": "4531900",
+      "name": "Escape from Tarkov: USEC - Deadly Frog",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531900/f14f0d961f769a3dbc212edb6521ba993c229960/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531900.json",
+      "metadata_status": "appinfo"
+    },
+    "4531910": {
+      "appid": "4531910",
+      "name": "Escape from Tarkov: USEC - Night Patrol",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531910/4c19ae6efa009c08b5f5cb2154898eca9c5fe376/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531910.json",
+      "metadata_status": "appinfo"
+    },
+    "4531920": {
+      "appid": "4531920",
+      "name": "Escape from Tarkov: USEC - Woodland Infiltrator",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531920/c908125edf44968e14ff88224cbaf1b9843556ac/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531920.json",
+      "metadata_status": "appinfo"
+    },
+    "4531930": {
+      "appid": "4531930",
+      "name": "Escape from Tarkov: USEC - Urban Responder",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531930/7bddc637463d832cc527197d536dcca89ed02642/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531930.json",
+      "metadata_status": "appinfo"
+    },
+    "4531940": {
+      "appid": "4531940",
+      "name": "Escape from Tarkov: USEC - AC Ranger Green",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531940/ae5e22decd6b344dedb2323096a5b2ce7bc16d3a/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531940.json",
+      "metadata_status": "appinfo"
+    },
+    "4531950": {
+      "appid": "4531950",
+      "name": "Escape from Tarkov: USEC - Vanguard",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531950/e2f2e3f2203ca949097cf2a842ae2567efe29e29/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531950.json",
+      "metadata_status": "appinfo"
+    },
+    "4531960": {
+      "appid": "4531960",
+      "name": "Escape from Tarkov: USEC - Special Ops",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531960/8d1040bd26c364f29ed5c9fc40e2e5d8702d190f/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531960.json",
+      "metadata_status": "appinfo"
+    },
+    "4531970": {
+      "appid": "4531970",
+      "name": "Escape from Tarkov: USEC - Scadi",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4531970/e9354be87e5833c30f3d43d39a662fcd0f2ed87a/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4531970.json",
+      "metadata_status": "appinfo"
+    },
+    "4589090": {
+      "appid": "4589090",
+      "name": "Escape from Tarkov: USEC - ScavTac",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4589090/109ca2ed9c4a5e29fc3aaf4523781be6462aba26/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4589090.json",
+      "metadata_status": "appinfo"
+    },
+    "4589100": {
+      "appid": "4589100",
+      "name": "Escape from Tarkov: BEAR - Three Stripes",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4589100/fce5e20ca9169bd9e4b1606c6901aae5dfc5d99d/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4589100.json",
+      "metadata_status": "appinfo"
+    },
     "4635190": {
       "appid": "4635190",
       "name": "SCUM Woodland Furniture Pack",
@@ -3376,6 +3671,24 @@
       "metadata_file": "2129530/DLCs/4733910.json",
       "metadata_status": "appinfo"
     },
+    "4764340": {
+      "appid": "4764340",
+      "name": "Escape from Tarkov: BEAR - Slavianka",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4764340/da9bd03d0a06fa77c3e7fc1c90a65cc150bf1749/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4764340.json",
+      "metadata_status": "appinfo"
+    },
+    "4764350": {
+      "appid": "4764350",
+      "name": "Escape from Tarkov: USEC - GEN4",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4764350/53d359d9ac5406b2a4116bc2b2935ba47665504e/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4764350.json",
+      "metadata_status": "appinfo"
+    },
     "4765430": {
       "appid": "4765430",
       "name": "NBA 2K26 LTO Pre-Order Bonus",
@@ -3383,6 +3696,15 @@
       "parent": "3472040",
       "store_visible": false,
       "metadata_file": "3472040/DLCs/4765430.json"
+    },
+    "4898900": {
+      "appid": "4898900",
+      "name": "Escape from Tarkov: TarCoin Special Offer",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4898900/0dfbc1a55fe94b4f5b905a0d68177f7628b4f670/header.jpg",
+      "parent": "3932890",
+      "store_visible": false,
+      "metadata_file": "3932890/DLCs/4898900.json",
+      "metadata_status": "appinfo"
     },
     "5006300": {
       "appid": "5006300",
@@ -3535,6 +3857,14 @@
       "discovered": 12,
       "stored": 12,
       "full_appinfo": 12,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "3932890": {
+      "discovered": 32,
+      "stored": 32,
+      "full_appinfo": 32,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []

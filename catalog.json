@@ -4762,6 +4762,75 @@
     "added_ts": 1795323696
   },
   {
+    "id": "game-3932890",
+    "appid": 3932890,
+    "name": "Escape from Tarkov",
+    "developer": "Battlestate Games",
+    "publisher": "Battlestate Games",
+    "installdir": "Escape from Tarkov",
+    "launch_exes": [
+      "launcher\\BsgLauncher.exe",
+      "BsgLauncher.exe"
+    ],
+    "launch_exe": "launcher\\BsgLauncher.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "27690800",
+    "has_metadata": true,
+    "depot_base": 3932891,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3932890/894f635ec3bc5597921524f04a007f5f33f6dcbe/library_capsule.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "27690800",
+        "branch": "public 🔥Update 1.4.0.0",
+        "label": "public 🔥Update 1.4.0.0 - Build 27690800 (12/26/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228988",
+          "229005",
+          "3932891",
+          "3932892"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1798466654
+  },
+  {
     "id": "game-4032350",
     "appid": 4032350,
     "name": "EA SPORTS™ College Football 27",

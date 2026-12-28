@@ -1,0 +1,167 @@
+{
+  "_change_number": 37521854,
+  "_missing_token": false,
+  "_sha": "233421ef424312c7ef2979b3026311f691d2309b",
+  "_size": 3178,
+  "appid": "4764350",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {
+      "0": {
+        "name": "Battlestate Games",
+        "type": "developer"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_20": "1",
+      "category_22": "1",
+      "category_29": "1",
+      "category_35": "1",
+      "category_36": "1",
+      "category_38": "1",
+      "category_49": "1",
+      "category_66": "1",
+      "category_67": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_70": "1",
+      "category_74": "1",
+      "category_9": "1"
+    },
+    "exfgls": "9",
+    "gameid": "4764350",
+    "genres": {
+      "0": "1",
+      "1": "29",
+      "2": "3",
+      "3": "28"
+    },
+    "header_image": {
+      "english": "53d359d9ac5406b2a4116bc2b2935ba47665504e/header.jpg"
+    },
+    "name": "Escape from Tarkov: USEC - GEN4",
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3932890",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "81",
+    "review_score": "7",
+    "small_capsule": {
+      "english": "f0cb24d4ae782266a1b3e6ed9b29d856d217a88c/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1779952313",
+    "store_asset_mtime": "1779457620",
+    "store_screenshot": "cf96b2361643998344b940e3e36e5ad195b0bc79/ss_cf96b2361643998344b940e3e36e5ad195b0bc79.jpg",
+    "store_tags": {
+      "0": "1721",
+      "1": "1199779",
+      "10": "3839",
+      "11": "6730",
+      "12": "4175",
+      "13": "1775",
+      "14": "128",
+      "15": "19",
+      "16": "599",
+      "17": "1662",
+      "18": "3843",
+      "19": "1678",
+      "2": "5765",
+      "3": "1708",
+      "4": "1774",
+      "5": "353880",
+      "6": "1663",
+      "7": "4168",
+      "8": "3859",
+      "9": "3978"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "czech": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "hungarian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "indonesian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "romanian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "thai": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "turkish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "vietnamese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Battlestate Games",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "3932890",
+    "homepage": "https://www.escapefromtarkov.com/",
+    "mustownapptopurchase": "3932890"
+  }
+}

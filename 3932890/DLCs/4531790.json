@@ -1,0 +1,152 @@
+{
+  "_change_number": 37073650,
+  "_missing_token": false,
+  "_sha": "12dfbd357d8bca703420cbeb64eca8c6515819df",
+  "_size": 2921,
+  "appid": "4531790",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {
+      "0": {
+        "name": "Battlestate Games",
+        "type": "developer"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_20": "1",
+      "category_22": "1",
+      "category_29": "1",
+      "category_35": "1",
+      "category_36": "1",
+      "category_38": "1",
+      "category_49": "1",
+      "category_66": "1",
+      "category_67": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_70": "1",
+      "category_74": "1",
+      "category_9": "1"
+    },
+    "exfgls": "9",
+    "gameid": "4531790",
+    "genres": {
+      "0": "1",
+      "1": "29",
+      "2": "3",
+      "3": "28"
+    },
+    "header_image": {
+      "english": "3be27ab911889c75e015f0d9c14886da2a989150/header.jpg"
+    },
+    "name": "Escape from Tarkov: BEAR - Classic",
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3932890",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "74a59708383524509ecbe90337229594453647d9/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1776241553",
+    "store_asset_mtime": "1775216320",
+    "store_screenshot": "dd426ef25f03bcf53a6d47c2c495718fd6a4e9c3/ss_dd426ef25f03bcf53a6d47c2c495718fd6a4e9c3.jpg",
+    "store_tags": {
+      "0": "19",
+      "1": "122",
+      "2": "128",
+      "3": "599"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "czech": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "hungarian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "indonesian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "romanian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "slovak": {
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "thai": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "turkish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "vietnamese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Battlestate Games",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "3932890",
+    "homepage": "https://www.escapefromtarkov.com/",
+    "mustownapptopurchase": "3932890"
+  }
+}
