@@ -1,0 +1,33 @@
+{
+  "_change_number": 27209232,
+  "_missing_token": false,
+  "_sha": "20d2af49fb89d9afc978043e765170cb7d347218",
+  "_size": 1229,
+  "appid": "3312270",
+  "common": {
+    "gameid": "3312270",
+    "name": "FINAL FANTASY VII REBIRTH Armor: Shinra Bangle Mk. II",
+    "name_localized": {
+      "brazilian": "FINAL FANTASY VII REBIRTH Armadura: Bracelete da Shinra II",
+      "english": "FINAL FANTASY VII REBIRTH Armor: Shinra Bangle Mk. II",
+      "french": "FINAL FANTASY VII REBIRTH Protection : Armille Shinra type 2",
+      "german": "FINAL FANTASY VII REBIRTH Rüstung: Shinra-Reif Typ II",
+      "italian": "FINAL FANTASY VII REBIRTH Protezione: Bracciale Shinra II",
+      "japanese": "FINAL FANTASY VII REBIRTH 防具：神羅バングル弐型",
+      "koreana": "FINAL FANTASY VII REBIRTH 방어구: 신라 뱅글 2형",
+      "latam": "FINAL FANTASY VII REBIRTH Armadura: aro de Shinra v. II",
+      "russian": "FINAL FANTASY VII REBIRTH Доспех: Shinra Bangle Mk. II",
+      "schinese": "FINAL FANTASY VII REBIRTH 防具：神罗手镯贰型",
+      "spanish": "FINAL FANTASY VII REBIRTH Protección: Brazalete de Shinra MK-II.",
+      "tchinese": "FINAL FANTASY VII REBIRTH 防具：神羅手鐲貳型"
+    },
+    "parent": "2909400",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2909400",
+    "mustownapptopurchase": "2909400"
+  }
+}

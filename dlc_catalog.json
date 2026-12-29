@@ -1,7 +1,7 @@
 {
-  "updated_at": 1798466919,
-  "total_games": 38,
-  "total_dlcs": 396,
+  "updated_at": 1798548144,
+  "total_games": 39,
+  "total_dlcs": 406,
   "games": {
     "1038250": [
       "1363540",
@@ -211,6 +211,18 @@
       "3890520",
       "4055140",
       "4724090"
+    ],
+    "2909400": [
+      "3260630",
+      "3260650",
+      "3260660",
+      "3260670",
+      "3260680",
+      "3312260",
+      "3312270",
+      "3312280",
+      "3361450",
+      "3376810"
     ],
     "311560": [
       "339030",
@@ -2646,6 +2658,78 @@
       "store_visible": false,
       "metadata_file": "1903340/DLCs/3228520.json"
     },
+    "3260630": {
+      "appid": "3260630",
+      "name": "FINAL FANTASY VII REBIRTH Digital Mini Soundtrack & Digital Art Book",
+      "image": "",
+      "parent": "2909400",
+      "store_visible": false,
+      "metadata_file": "2909400/DLCs/3260630.json",
+      "metadata_status": "appinfo"
+    },
+    "3260650": {
+      "appid": "3260650",
+      "name": "FINAL FANTASY VII REBIRTH Summon materia: Moogle trio",
+      "image": "",
+      "parent": "2909400",
+      "store_visible": false,
+      "metadata_file": "2909400/DLCs/3260650.json",
+      "metadata_status": "appinfo"
+    },
+    "3260660": {
+      "appid": "3260660",
+      "name": "FINAL FANTASY VII REBIRTH Summon materia: Magic Pot",
+      "image": "",
+      "parent": "2909400",
+      "store_visible": false,
+      "metadata_file": "2909400/DLCs/3260660.json",
+      "metadata_status": "appinfo"
+    },
+    "3260670": {
+      "appid": "3260670",
+      "name": "FINAL FANTASY VII REBIRTH Accessory: Reclaimant Choker",
+      "image": "",
+      "parent": "2909400",
+      "store_visible": false,
+      "metadata_file": "2909400/DLCs/3260670.json",
+      "metadata_status": "appinfo"
+    },
+    "3260680": {
+      "appid": "3260680",
+      "name": "FINAL FANTASY VII REBIRTH Armor: Orchid Bracelet",
+      "image": "",
+      "parent": "2909400",
+      "store_visible": false,
+      "metadata_file": "2909400/DLCs/3260680.json",
+      "metadata_status": "appinfo"
+    },
+    "3312260": {
+      "appid": "3312260",
+      "name": "FINAL FANTASY VII REBIRTH Posh Chocobo Summoning Materia",
+      "image": "",
+      "parent": "2909400",
+      "store_visible": false,
+      "metadata_file": "2909400/DLCs/3312260.json",
+      "metadata_status": "appinfo"
+    },
+    "3312270": {
+      "appid": "3312270",
+      "name": "FINAL FANTASY VII REBIRTH Armor: Shinra Bangle Mk. II",
+      "image": "",
+      "parent": "2909400",
+      "store_visible": false,
+      "metadata_file": "2909400/DLCs/3312270.json",
+      "metadata_status": "appinfo"
+    },
+    "3312280": {
+      "appid": "3312280",
+      "name": "FINAL FANTASY VII REBIRTH Armor: Midgar Bangle Mk. II",
+      "image": "",
+      "parent": "2909400",
+      "store_visible": false,
+      "metadata_file": "2909400/DLCs/3312280.json",
+      "metadata_status": "appinfo"
+    },
     "3359740": {
       "appid": "3359740",
       "name": "Hello Kitty Island Adventure - Deluxe Edition",
@@ -2653,6 +2737,24 @@
       "parent": "2495100",
       "store_visible": false,
       "metadata_file": "2495100/DLCs/3359740.json"
+    },
+    "3361450": {
+      "appid": "3361450",
+      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition Upgrade",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3361450/header.jpg",
+      "parent": "2909400",
+      "store_visible": false,
+      "metadata_file": "2909400/DLCs/3361450.json",
+      "metadata_status": "appinfo"
+    },
+    "3376810": {
+      "appid": "3376810",
+      "name": "FINAL FANTASY VII REBIRTH Accessory: Kupo Charm & Survival Set",
+      "image": "",
+      "parent": "2909400",
+      "store_visible": false,
+      "metadata_file": "2909400/DLCs/3376810.json",
+      "metadata_status": "appinfo"
     },
     "3390820": {
       "appid": "3390820",
@@ -3967,6 +4069,14 @@
       "full_appinfo": 7,
       "steam_store": 0,
       "parent_appinfo": 2,
+      "missing_files": []
+    },
+    "2909400": {
+      "discovered": 10,
+      "stored": 10,
+      "full_appinfo": 10,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }

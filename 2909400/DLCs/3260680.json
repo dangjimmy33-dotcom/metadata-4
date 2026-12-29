@@ -1,0 +1,33 @@
+{
+  "_change_number": 30008797,
+  "_missing_token": false,
+  "_sha": "549779f262b5d599aaab0e8decad9e88bf727c85",
+  "_size": 1196,
+  "appid": "3260680",
+  "common": {
+    "gameid": "3260680",
+    "name": "FINAL FANTASY VII REBIRTH Armor: Orchid Bracelet",
+    "name_localized": {
+      "brazilian": "FINAL FANTASY VII REBIRTH Armadura: Pulseira de Orquídea",
+      "english": "FINAL FANTASY VII REBIRTH Armor: Orchid Bracelet",
+      "french": "FINAL FANTASY VII REBIRTH Protection : bracelet orchidée",
+      "german": "FINAL FANTASY VII REBIRTH Rüstung: Orchideenarmreif",
+      "italian": "FINAL FANTASY VII REBIRTH Protezione: Bracciale orchidea",
+      "japanese": "FINAL FANTASY VII REBIRTH 防具：オーキッドブレス",
+      "koreana": "FINAL FANTASY VII REBIRTH 방어구: 오키드 브레스",
+      "latam": "FINAL FANTASY VII REBIRTH Armadura: Brazalete de orquídea",
+      "russian": "FINAL FANTASY VII REBIRTH Доспехи: Orchid Bracelet.",
+      "schinese": "FINAL FANTASY VII REBIRTH 防具：兰花手环",
+      "spanish": "FINAL FANTASY VII REBIRTH Protección: Pulsera de orquídea",
+      "tchinese": "FINAL FANTASY VII REBIRTH 防具：蘭花手環"
+    },
+    "parent": "2909400",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2909400",
+    "mustownapptopurchase": "2909400"
+  }
+}

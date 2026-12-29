@@ -1,0 +1,33 @@
+{
+  "_change_number": 27209232,
+  "_missing_token": false,
+  "_sha": "b05d4717554f5b0c927e00150f86057728ae2ee6",
+  "_size": 1255,
+  "appid": "3312280",
+  "common": {
+    "gameid": "3312280",
+    "name": "FINAL FANTASY VII REBIRTH Armor: Midgar Bangle Mk. II",
+    "name_localized": {
+      "brazilian": "FINAL FANTASY VII REBIRTH Armadura: Bracelete de Midgar II",
+      "english": "FINAL FANTASY VII REBIRTH Armor: Midgar Bangle Mk. II",
+      "french": "FINAL FANTASY VII REBIRTH Protection : Armille Midgar série 2",
+      "german": "FINAL FANTASY VII REBIRTH Rüstung: Midgar-Reif MK-II",
+      "italian": "FINAL FANTASY VII REBIRTH Protezione: Bracciale di Midgar MK-II",
+      "japanese": "FINAL FANTASY VII REBIRTH 防具：ミッドガルバングルMK-II",
+      "koreana": "FINAL FANTASY VII REBIRTH 방어구: 미드가르 뱅글 MK-II",
+      "latam": "FINAL FANTASY VII REBIRTH Armadura: aro de Midgar v. II",
+      "russian": "FINAL FANTASY VII REBIRTH Доспех: Midgar Bangle Mk. II",
+      "schinese": "FINAL FANTASY VII REBIRTH 防具：米德加手镯MK-II",
+      "spanish": "FINAL FANTASY VII REBIRTH Protección: Brazalete de Midgar MK-II.",
+      "tchinese": "FINAL FANTASY VII REBIRTH 防具：米德加手鐲MK-II"
+    },
+    "parent": "2909400",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2909400",
+    "mustownapptopurchase": "2909400"
+  }
+}

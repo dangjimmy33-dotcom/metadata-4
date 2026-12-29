@@ -1,0 +1,33 @@
+{
+  "_change_number": 38576649,
+  "_missing_token": false,
+  "_sha": "6289ab2acd4e33db2a8614cbad4d756a3e2e7d13",
+  "_size": 1307,
+  "appid": "3312260",
+  "common": {
+    "gameid": "3312260",
+    "name": "FINAL FANTASY VII REBIRTH Posh Chocobo Summoning Materia",
+    "name_localized": {
+      "brazilian": "FINAL FANTASY VII REBIRTH Matéria de Invocação: Chocobo Chique",
+      "english": "FINAL FANTASY VII REBIRTH Posh Chocobo Summoning Materia",
+      "french": "FINAL FANTASY VII REBIRTH Matéria d'invocation Chocobo chicos",
+      "german": "FINAL FANTASY VII REBIRTH Beschwörer-Materia: Choco-Chic",
+      "italian": "FINAL FANTASY VII REBIRTH Materia di invocazione: Chocobetto",
+      "japanese": "FINAL FANTASY VII REBIRTH 召喚マテリア：ファンシーチョコボ",
+      "koreana": "FINAL FANTASY VII REBIRTH 소환 마테리아: 팬시 초코보",
+      "latam": "FINAL FANTASY VII REBIRTH Materia de invocación del chocobo elegante",
+      "russian": "FINAL FANTASY VII REBIRTH Материя призыва: Posh Chocobo.",
+      "schinese": "FINAL FANTASY VII REBIRTH 召唤魔晶石：花俏陆行鸟",
+      "spanish": "FINAL FANTASY VII REBIRTH Materia de invocación Chocobo coqueto",
+      "tchinese": "FINAL FANTASY VII REBIRTH 召喚魔晶石：花俏陸行鳥"
+    },
+    "parent": "2909400",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2909400",
+    "mustownapptopurchase": "2909400"
+  }
+}

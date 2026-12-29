@@ -1,0 +1,33 @@
+{
+  "_change_number": 30008797,
+  "_missing_token": false,
+  "_sha": "c31f8a6a4fe8b1487d5b9ffda0bc52e760f6b5d8",
+  "_size": 1269,
+  "appid": "3260660",
+  "common": {
+    "gameid": "3260660",
+    "name": "FINAL FANTASY VII REBIRTH Summon materia: Magic Pot",
+    "name_localized": {
+      "brazilian": "FINAL FANTASY VII REBIRTH Matéria de invocação: Jarro Mágico",
+      "english": "FINAL FANTASY VII REBIRTH Summon materia: Magic Pot",
+      "french": "FINAL FANTASY VII REBIRTH Matéria d'invocation : Pot magique",
+      "german": "FINAL FANTASY VII REBIRTH Beschwörer-Materia: Zauberpott",
+      "italian": "FINAL FANTASY VII REBIRTH Materia di invocazione: Giara magica",
+      "japanese": "FINAL FANTASY VII REBIRTH 召喚マテリア：マジックポット",
+      "koreana": "FINAL FANTASY VII REBIRTH 소환 마테리아: 매직 포트",
+      "latam": "FINAL FANTASY VII REBIRTH Materia de invocación: Vasija mágica",
+      "russian": "FINAL FANTASY VII REBIRTH Материя призыва: Magic Pot.",
+      "schinese": "FINAL FANTASY VII REBIRTH 召唤魔晶石：魔法瓮",
+      "spanish": "FINAL FANTASY VII REBIRTH Materia de invocación: Vasija mágica",
+      "tchinese": "FINAL FANTASY VII REBIRTH 召喚魔晶石：魔法甕"
+    },
+    "parent": "2909400",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2909400",
+    "mustownapptopurchase": "2909400"
+  }
+}

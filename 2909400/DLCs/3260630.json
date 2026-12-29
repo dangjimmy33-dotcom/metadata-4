@@ -1,0 +1,54 @@
+{
+  "_change_number": 30008797,
+  "_missing_token": false,
+  "_sha": "35e653da6be8108e3c0ab54ed036b0d44cd87aa9",
+  "_size": 1835,
+  "appid": "3260630",
+  "common": {
+    "gameid": "3260630",
+    "name": "FINAL FANTASY VII REBIRTH Digital Mini Soundtrack & Digital Art Book",
+    "name_localized": {
+      "brazilian": "FINAL FANTASY VII REBIRTH Minitrilha sonora digital & Livro de arte digital",
+      "english": "FINAL FANTASY VII REBIRTH Digital Mini Soundtrack & Digital Art Book",
+      "french": "FINAL FANTASY VII REBIRTH Mini bande-son numérique & Artbook numérique",
+      "german": "FINAL FANTASY VII REBIRTH Digitaler Mini-Soundtrack & Digitales Artbook ",
+      "italian": "FINAL FANTASY VII REBIRTH Mini colonna sonora digitale & Artbook digitale",
+      "japanese": "FINAL FANTASY VII REBIRTH デジタルミニサウンドトラック & デジタルアートブック",
+      "koreana": "FINAL FANTASY VII REBIRTH 디지털 미니 사운드트랙 & 디지털 아트북",
+      "latam": "FINAL FANTASY VII REBIRTH Minibanda sonora digital & Libro de arte digital",
+      "russian": "FINAL FANTASY VII REBIRTH Цифровой мини-саундтрек. & Цифровой артбук.",
+      "schinese": "FINAL FANTASY VII REBIRTH 数字迷你原声带 & 数字美术画册",
+      "spanish": "FINAL FANTASY VII REBIRTH Mini banda sonora digital & Libro de arte digital",
+      "tchinese": "FINAL FANTASY VII REBIRTH 數位迷你原聲帶 & 數位美術畫冊"
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2909400",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "depots": {
+    "3260630": {
+      "dlcappid": "3260630",
+      "manifests": {
+        "public": {
+          "download": "96",
+          "gid": "2312058563762645934",
+          "size": "41"
+        }
+      }
+    },
+    "branches": {
+      "public": {
+        "buildid": "17104813",
+        "timeupdated": "1737633720"
+      }
+    }
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2909400",
+    "mustownapptopurchase": "2909400"
+  }
+}

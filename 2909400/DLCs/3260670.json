@@ -1,0 +1,33 @@
+{
+  "_change_number": 30008797,
+  "_missing_token": false,
+  "_sha": "a2985444ab1c9819a24eb6c8e71b92d1aecf364b",
+  "_size": 1253,
+  "appid": "3260670",
+  "common": {
+    "gameid": "3260670",
+    "name": "FINAL FANTASY VII REBIRTH Accessory: Reclaimant Choker",
+    "name_localized": {
+      "brazilian": "FINAL FANTASY VII REBIRTH Acessório: Gargantilha de Postulante",
+      "english": "FINAL FANTASY VII REBIRTH Accessory: Reclaimant Choker",
+      "french": "FINAL FANTASY VII REBIRTH Accessoire : ras-de-cou du cycle de la vie",
+      "german": "FINAL FANTASY VII REBIRTH Accessoire: Lebensspendendes Halsband",
+      "italian": "FINAL FANTASY VII REBIRTH Accessorio: Collana restitutiva",
+      "japanese": "FINAL FANTASY VII REBIRTH アクセサリ：トリートチョーカー",
+      "koreana": "FINAL FANTASY VII REBIRTH 액세서리: 트리트 초커",
+      "latam": "FINAL FANTASY VII REBIRTH Accesorio: Gargantilla restauradora",
+      "russian": "FINAL FANTASY VII REBIRTH Аксессуар: Reclaimant Choker.",
+      "schinese": "FINAL FANTASY VII REBIRTH 配件：医疗颈链",
+      "spanish": "FINAL FANTASY VII REBIRTH Accesorio: Collar del alivio",
+      "tchinese": "FINAL FANTASY VII REBIRTH 配件：醫療頸鍊"
+    },
+    "parent": "2909400",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2909400",
+    "mustownapptopurchase": "2909400"
+  }
+}

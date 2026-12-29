@@ -1,0 +1,38 @@
+{
+  "_change_number": 27209232,
+  "_missing_token": false,
+  "_sha": "7734ea7e65561f2213db3c7d685172a956925d68",
+  "_size": 1548,
+  "appid": "3376810",
+  "common": {
+    "gameid": "3376810",
+    "name": "FINAL FANTASY VII REBIRTH Accessory: Kupo Charm & Survival Set",
+    "name_localized": {
+      "brazilian": "FINAL FANTASY VII REBIRTH Acessório: Amuleto Kupo & Kit de Sobrevivência",
+      "english": "FINAL FANTASY VII REBIRTH Accessory: Kupo Charm & Survival Set",
+      "french": "FINAL FANTASY VII REBIRTH Accessoire : Mogrigris & Lot d'objets de départ à l'aventure",
+      "german": "FINAL FANTASY VII REBIRTH Accessoire: Kupo-Talisman & Abenteurer-Set",
+      "italian": "FINAL FANTASY VII REBIRTH Accessorio: Portafortuna moguri & Set per l'avventura",
+      "japanese": "FINAL FANTASY VII REBIRTH アクセサリ：クポチャーム & 冒険アイテムセット",
+      "koreana": "FINAL FANTASY VII REBIRTH 액세서리: 쿠뽀 참 & 모험 아이템 세트",
+      "latam": "FINAL FANTASY VII REBIRTH Accesorio: amuleto Kupo & Conjunto de supervivencia",
+      "russian": "FINAL FANTASY VII REBIRTH Аксессуар: Kupo Charm. & Набор для выживания. ",
+      "schinese": "FINAL FANTASY VII REBIRTH 配件：咕波幸运符 & 冒险道具套装",
+      "spanish": "FINAL FANTASY VII REBIRTH Accesorio: Amuleto de kupó & Kit de supervivencia",
+      "tchinese": "FINAL FANTASY VII REBIRTH 配件：咕波幸運符 & 冒險道具組"
+    },
+    "parent": "2909400",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "19",
+      "1": "21",
+      "2": "122"
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2909400",
+    "mustownapptopurchase": "2909400"
+  }
+}

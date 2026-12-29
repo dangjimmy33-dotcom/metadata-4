@@ -1,0 +1,33 @@
+{
+  "_change_number": 27209232,
+  "_missing_token": false,
+  "_sha": "d9ffafb45dd24d1f80f1fc0075b1a2f01ca342f0",
+  "_size": 1282,
+  "appid": "3260650",
+  "common": {
+    "gameid": "3260650",
+    "name": "FINAL FANTASY VII REBIRTH Summon materia: Moogle trio",
+    "name_localized": {
+      "brazilian": "FINAL FANTASY VII REBIRTH Matéria de invocação: Trio Moogle",
+      "english": "FINAL FANTASY VII REBIRTH Summon materia: Moogle trio",
+      "french": "FINAL FANTASY VII REBIRTH Matéria d'invocation : Trio de mogs",
+      "german": "FINAL FANTASY VII REBIRTH Beschwörer-Materia: Mogry-Trio",
+      "italian": "FINAL FANTASY VII REBIRTH Materia di invocazione: Trio moguri",
+      "japanese": "FINAL FANTASY VII REBIRTH 召喚マテリア：モーグリーズ",
+      "koreana": "FINAL FANTASY VII REBIRTH 소환 마테리아: 모그리 군단",
+      "latam": "FINAL FANTASY VII REBIRTH Materia de invocación: Trío moogle",
+      "russian": "FINAL FANTASY VII REBIRTH Материя призыва: Moogle Trio.",
+      "schinese": "FINAL FANTASY VII REBIRTH 召唤魔晶石：莫古力团",
+      "spanish": "FINAL FANTASY VII REBIRTH Materia de invocación: Trinidad de moguris",
+      "tchinese": "FINAL FANTASY VII REBIRTH 召喚魔晶石：莫古利團"
+    },
+    "parent": "2909400",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2909400",
+    "mustownapptopurchase": "2909400"
+  }
+}
