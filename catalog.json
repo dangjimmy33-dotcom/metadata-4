@@ -4594,6 +4594,84 @@
     "added_ts": 1794889815
   },
   {
+    "id": "game-379720",
+    "appid": 379720,
+    "name": "DOOM",
+    "developer": "id Software",
+    "publisher": "Bethesda Softworks",
+    "installdir": "DOOM",
+    "launch_exes": [
+      "DOOMx64.exe"
+    ],
+    "launch_exe": "DOOMx64.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "13954591",
+    "has_metadata": true,
+    "depot_base": 379721,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/379720/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/379720/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "13954591",
+        "branch": "public",
+        "label": "Public - Build 13954591 (04/05/2024)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228986",
+          "228990",
+          "379721",
+          "379722",
+          "379723",
+          "379724",
+          "379725",
+          "379726",
+          "379727",
+          "379728",
+          "379729",
+          "446371",
+          "446372",
+          "446373"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1798694034
+  },
+  {
     "id": "game-3813350",
     "appid": 3813350,
     "name": "Azure Striker Gunvolt Trilogy Enhanced",

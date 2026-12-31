@@ -1,7 +1,7 @@
 {
-  "updated_at": 1798610763,
-  "total_games": 40,
-  "total_dlcs": 407,
+  "updated_at": 1798694041,
+  "total_games": 41,
+  "total_dlcs": 413,
   "games": {
     "1038250": [
       "1363540",
@@ -315,6 +315,14 @@
       "540810",
       "598110",
       "3868650"
+    ],
+    "379720": [
+      "446370",
+      "458020",
+      "499590",
+      "527180",
+      "559040",
+      "567300"
     ],
     "3813350": [
       "5165600"
@@ -1213,6 +1221,24 @@
       "store_visible": false,
       "metadata_file": "391220/DLCs/437800.json"
     },
+    "446370": {
+      "appid": "446370",
+      "name": "AppID 446370",
+      "image": "",
+      "parent": "379720",
+      "store_visible": false,
+      "metadata_file": "379720/DLCs/446370.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "458020": {
+      "appid": "458020",
+      "name": "AppID 458020",
+      "image": "",
+      "parent": "379720",
+      "store_visible": false,
+      "metadata_file": "379720/DLCs/458020.json",
+      "metadata_status": "parent_appinfo"
+    },
     "480630": {
       "appid": "480630",
       "name": "Fallout 4 - Contraptions Workshop",
@@ -1237,6 +1263,15 @@
       "store_visible": false,
       "metadata_file": "377160/DLCs/490650.json"
     },
+    "499590": {
+      "appid": "499590",
+      "name": "DOOM - Unto The Evil DLC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/499590/header.jpg",
+      "parent": "379720",
+      "store_visible": false,
+      "metadata_file": "379720/DLCs/499590.json",
+      "metadata_status": "appinfo"
+    },
     "505540": {
       "appid": "505540",
       "name": "Rise of the Tomb Raider 20 Year Celebration Pack",
@@ -1253,6 +1288,15 @@
       "store_visible": false,
       "metadata_file": "391220/DLCs/526660.json"
     },
+    "527180": {
+      "appid": "527180",
+      "name": "DOOM - Hell Followed DLC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/527180/header.jpg",
+      "parent": "379720",
+      "store_visible": false,
+      "metadata_file": "379720/DLCs/527180.json",
+      "metadata_status": "appinfo"
+    },
     "540810": {
       "appid": "540810",
       "name": "Fallout 4 - High Resolution Texture Pack",
@@ -1268,6 +1312,24 @@
       "parent": "391220",
       "store_visible": false,
       "metadata_file": "391220/DLCs/541750.json"
+    },
+    "559040": {
+      "appid": "559040",
+      "name": "DOOM - Bloodfall DLC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/559040/header.jpg",
+      "parent": "379720",
+      "store_visible": false,
+      "metadata_file": "379720/DLCs/559040.json",
+      "metadata_status": "appinfo"
+    },
+    "567300": {
+      "appid": "567300",
+      "name": "AppID 567300",
+      "image": "",
+      "parent": "379720",
+      "store_visible": false,
+      "metadata_file": "379720/DLCs/567300.json",
+      "metadata_status": "parent_appinfo"
     },
     "598110": {
       "appid": "598110",
@@ -4097,6 +4159,14 @@
       "full_appinfo": 0,
       "steam_store": 0,
       "parent_appinfo": 1,
+      "missing_files": []
+    },
+    "379720": {
+      "discovered": 6,
+      "stored": 6,
+      "full_appinfo": 3,
+      "steam_store": 0,
+      "parent_appinfo": 3,
       "missing_files": []
     }
   }
